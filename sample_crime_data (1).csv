@@ -1,0 +1,2881 @@
+date,city,area,crime_type,reported_count
+2024-01-01,Sample City A,Area 01,Property,23
+2024-01-01,Sample City A,Area 01,Traffic,21
+2024-01-01,Sample City A,Area 01,Public Order,12
+2024-01-01,Sample City A,Area 01,Cyber,10
+2024-01-01,Sample City A,Area 01,Violence (aggregate),7
+2024-01-01,Sample City A,Area 02,Property,14
+2024-01-01,Sample City A,Area 02,Traffic,13
+2024-01-01,Sample City A,Area 02,Public Order,11
+2024-01-01,Sample City A,Area 02,Cyber,9
+2024-01-01,Sample City A,Area 02,Violence (aggregate),6
+2024-01-01,Sample City A,Area 03,Property,19
+2024-01-01,Sample City A,Area 03,Traffic,15
+2024-01-01,Sample City A,Area 03,Public Order,10
+2024-01-01,Sample City A,Area 03,Cyber,4
+2024-01-01,Sample City A,Area 03,Violence (aggregate),5
+2024-01-01,Sample City A,Area 04,Property,21
+2024-01-01,Sample City A,Area 04,Traffic,10
+2024-01-01,Sample City A,Area 04,Public Order,13
+2024-01-01,Sample City A,Area 04,Cyber,9
+2024-01-01,Sample City A,Area 04,Violence (aggregate),3
+2024-01-01,Sample City A,Area 05,Property,14
+2024-01-01,Sample City A,Area 05,Traffic,17
+2024-01-01,Sample City A,Area 05,Public Order,9
+2024-01-01,Sample City A,Area 05,Cyber,8
+2024-01-01,Sample City A,Area 05,Violence (aggregate),5
+2024-01-01,Sample City A,Area 06,Property,17
+2024-01-01,Sample City A,Area 06,Traffic,19
+2024-01-01,Sample City A,Area 06,Public Order,8
+2024-01-01,Sample City A,Area 06,Cyber,6
+2024-01-01,Sample City A,Area 06,Violence (aggregate),11
+2024-01-01,Sample City A,Area 07,Property,23
+2024-01-01,Sample City A,Area 07,Traffic,24
+2024-01-01,Sample City A,Area 07,Public Order,10
+2024-01-01,Sample City A,Area 07,Cyber,2
+2024-01-01,Sample City A,Area 07,Violence (aggregate),4
+2024-01-01,Sample City A,Area 08,Property,21
+2024-01-01,Sample City A,Area 08,Traffic,20
+2024-01-01,Sample City A,Area 08,Public Order,11
+2024-01-01,Sample City A,Area 08,Cyber,9
+2024-01-01,Sample City A,Area 08,Violence (aggregate),2
+2024-01-01,Sample City B,Area 01,Property,12
+2024-01-01,Sample City B,Area 01,Traffic,14
+2024-01-01,Sample City B,Area 01,Public Order,10
+2024-01-01,Sample City B,Area 01,Cyber,3
+2024-01-01,Sample City B,Area 01,Violence (aggregate),4
+2024-01-01,Sample City B,Area 02,Property,13
+2024-01-01,Sample City B,Area 02,Traffic,8
+2024-01-01,Sample City B,Area 02,Public Order,3
+2024-01-01,Sample City B,Area 02,Cyber,6
+2024-01-01,Sample City B,Area 02,Violence (aggregate),2
+2024-01-01,Sample City B,Area 03,Property,16
+2024-01-01,Sample City B,Area 03,Traffic,5
+2024-01-01,Sample City B,Area 03,Public Order,5
+2024-01-01,Sample City B,Area 03,Cyber,12
+2024-01-01,Sample City B,Area 03,Violence (aggregate),3
+2024-01-01,Sample City B,Area 04,Property,15
+2024-01-01,Sample City B,Area 04,Traffic,12
+2024-01-01,Sample City B,Area 04,Public Order,13
+2024-01-01,Sample City B,Area 04,Cyber,6
+2024-01-01,Sample City B,Area 04,Violence (aggregate),2
+2024-01-01,Sample City B,Area 05,Property,23
+2024-01-01,Sample City B,Area 05,Traffic,14
+2024-01-01,Sample City B,Area 05,Public Order,8
+2024-01-01,Sample City B,Area 05,Cyber,8
+2024-01-01,Sample City B,Area 05,Violence (aggregate),4
+2024-01-01,Sample City B,Area 06,Property,14
+2024-01-01,Sample City B,Area 06,Traffic,16
+2024-01-01,Sample City B,Area 06,Public Order,7
+2024-01-01,Sample City B,Area 06,Cyber,11
+2024-01-01,Sample City B,Area 06,Violence (aggregate),2
+2024-01-01,Sample City B,Area 07,Property,15
+2024-01-01,Sample City B,Area 07,Traffic,11
+2024-01-01,Sample City B,Area 07,Public Order,9
+2024-01-01,Sample City B,Area 07,Cyber,5
+2024-01-01,Sample City B,Area 07,Violence (aggregate),3
+2024-01-01,Sample City B,Area 08,Property,22
+2024-01-01,Sample City B,Area 08,Traffic,3
+2024-01-01,Sample City B,Area 08,Public Order,5
+2024-01-01,Sample City B,Area 08,Cyber,7
+2024-01-01,Sample City B,Area 08,Violence (aggregate),6
+2024-01-01,Sample City C,Area 01,Property,19
+2024-01-01,Sample City C,Area 01,Traffic,10
+2024-01-01,Sample City C,Area 01,Public Order,13
+2024-01-01,Sample City C,Area 01,Cyber,9
+2024-01-01,Sample City C,Area 01,Violence (aggregate),8
+2024-01-01,Sample City C,Area 02,Property,16
+2024-01-01,Sample City C,Area 02,Traffic,16
+2024-01-01,Sample City C,Area 02,Public Order,12
+2024-01-01,Sample City C,Area 02,Cyber,6
+2024-01-01,Sample City C,Area 02,Violence (aggregate),9
+2024-01-01,Sample City C,Area 03,Property,22
+2024-01-01,Sample City C,Area 03,Traffic,17
+2024-01-01,Sample City C,Area 03,Public Order,17
+2024-01-01,Sample City C,Area 03,Cyber,8
+2024-01-01,Sample City C,Area 03,Violence (aggregate),5
+2024-01-01,Sample City C,Area 04,Property,21
+2024-01-01,Sample City C,Area 04,Traffic,20
+2024-01-01,Sample City C,Area 04,Public Order,9
+2024-01-01,Sample City C,Area 04,Cyber,6
+2024-01-01,Sample City C,Area 04,Violence (aggregate),8
+2024-01-01,Sample City C,Area 05,Property,22
+2024-01-01,Sample City C,Area 05,Traffic,13
+2024-01-01,Sample City C,Area 05,Public Order,17
+2024-01-01,Sample City C,Area 05,Cyber,8
+2024-01-01,Sample City C,Area 05,Violence (aggregate),6
+2024-01-01,Sample City C,Area 06,Property,28
+2024-01-01,Sample City C,Area 06,Traffic,19
+2024-01-01,Sample City C,Area 06,Public Order,12
+2024-01-01,Sample City C,Area 06,Cyber,8
+2024-01-01,Sample City C,Area 06,Violence (aggregate),4
+2024-01-01,Sample City C,Area 07,Property,24
+2024-01-01,Sample City C,Area 07,Traffic,16
+2024-01-01,Sample City C,Area 07,Public Order,12
+2024-01-01,Sample City C,Area 07,Cyber,17
+2024-01-01,Sample City C,Area 07,Violence (aggregate),8
+2024-01-01,Sample City C,Area 08,Property,23
+2024-01-01,Sample City C,Area 08,Traffic,26
+2024-01-01,Sample City C,Area 08,Public Order,4
+2024-01-01,Sample City C,Area 08,Cyber,10
+2024-01-01,Sample City C,Area 08,Violence (aggregate),6
+2024-02-01,Sample City A,Area 01,Property,26
+2024-02-01,Sample City A,Area 01,Traffic,22
+2024-02-01,Sample City A,Area 01,Public Order,11
+2024-02-01,Sample City A,Area 01,Cyber,8
+2024-02-01,Sample City A,Area 01,Violence (aggregate),8
+2024-02-01,Sample City A,Area 02,Property,15
+2024-02-01,Sample City A,Area 02,Traffic,9
+2024-02-01,Sample City A,Area 02,Public Order,12
+2024-02-01,Sample City A,Area 02,Cyber,13
+2024-02-01,Sample City A,Area 02,Violence (aggregate),4
+2024-02-01,Sample City A,Area 03,Property,22
+2024-02-01,Sample City A,Area 03,Traffic,21
+2024-02-01,Sample City A,Area 03,Public Order,12
+2024-02-01,Sample City A,Area 03,Cyber,9
+2024-02-01,Sample City A,Area 03,Violence (aggregate),3
+2024-02-01,Sample City A,Area 04,Property,12
+2024-02-01,Sample City A,Area 04,Traffic,17
+2024-02-01,Sample City A,Area 04,Public Order,3
+2024-02-01,Sample City A,Area 04,Cyber,6
+2024-02-01,Sample City A,Area 04,Violence (aggregate),0
+2024-02-01,Sample City A,Area 05,Property,21
+2024-02-01,Sample City A,Area 05,Traffic,16
+2024-02-01,Sample City A,Area 05,Public Order,14
+2024-02-01,Sample City A,Area 05,Cyber,7
+2024-02-01,Sample City A,Area 05,Violence (aggregate),3
+2024-02-01,Sample City A,Area 06,Property,22
+2024-02-01,Sample City A,Area 06,Traffic,18
+2024-02-01,Sample City A,Area 06,Public Order,14
+2024-02-01,Sample City A,Area 06,Cyber,13
+2024-02-01,Sample City A,Area 06,Violence (aggregate),4
+2024-02-01,Sample City A,Area 07,Property,24
+2024-02-01,Sample City A,Area 07,Traffic,20
+2024-02-01,Sample City A,Area 07,Public Order,15
+2024-02-01,Sample City A,Area 07,Cyber,6
+2024-02-01,Sample City A,Area 07,Violence (aggregate),3
+2024-02-01,Sample City A,Area 08,Property,21
+2024-02-01,Sample City A,Area 08,Traffic,14
+2024-02-01,Sample City A,Area 08,Public Order,11
+2024-02-01,Sample City A,Area 08,Cyber,7
+2024-02-01,Sample City A,Area 08,Violence (aggregate),9
+2024-02-01,Sample City B,Area 01,Property,21
+2024-02-01,Sample City B,Area 01,Traffic,13
+2024-02-01,Sample City B,Area 01,Public Order,9
+2024-02-01,Sample City B,Area 01,Cyber,9
+2024-02-01,Sample City B,Area 01,Violence (aggregate),5
+2024-02-01,Sample City B,Area 02,Property,15
+2024-02-01,Sample City B,Area 02,Traffic,19
+2024-02-01,Sample City B,Area 02,Public Order,10
+2024-02-01,Sample City B,Area 02,Cyber,5
+2024-02-01,Sample City B,Area 02,Violence (aggregate),4
+2024-02-01,Sample City B,Area 03,Property,17
+2024-02-01,Sample City B,Area 03,Traffic,11
+2024-02-01,Sample City B,Area 03,Public Order,13
+2024-02-01,Sample City B,Area 03,Cyber,5
+2024-02-01,Sample City B,Area 03,Violence (aggregate),3
+2024-02-01,Sample City B,Area 04,Property,22
+2024-02-01,Sample City B,Area 04,Traffic,17
+2024-02-01,Sample City B,Area 04,Public Order,8
+2024-02-01,Sample City B,Area 04,Cyber,6
+2024-02-01,Sample City B,Area 04,Violence (aggregate),5
+2024-02-01,Sample City B,Area 05,Property,22
+2024-02-01,Sample City B,Area 05,Traffic,14
+2024-02-01,Sample City B,Area 05,Public Order,8
+2024-02-01,Sample City B,Area 05,Cyber,3
+2024-02-01,Sample City B,Area 05,Violence (aggregate),5
+2024-02-01,Sample City B,Area 06,Property,17
+2024-02-01,Sample City B,Area 06,Traffic,17
+2024-02-01,Sample City B,Area 06,Public Order,9
+2024-02-01,Sample City B,Area 06,Cyber,3
+2024-02-01,Sample City B,Area 06,Violence (aggregate),3
+2024-02-01,Sample City B,Area 07,Property,11
+2024-02-01,Sample City B,Area 07,Traffic,15
+2024-02-01,Sample City B,Area 07,Public Order,12
+2024-02-01,Sample City B,Area 07,Cyber,12
+2024-02-01,Sample City B,Area 07,Violence (aggregate),6
+2024-02-01,Sample City B,Area 08,Property,11
+2024-02-01,Sample City B,Area 08,Traffic,16
+2024-02-01,Sample City B,Area 08,Public Order,6
+2024-02-01,Sample City B,Area 08,Cyber,4
+2024-02-01,Sample City B,Area 08,Violence (aggregate),7
+2024-02-01,Sample City C,Area 01,Property,26
+2024-02-01,Sample City C,Area 01,Traffic,22
+2024-02-01,Sample City C,Area 01,Public Order,11
+2024-02-01,Sample City C,Area 01,Cyber,18
+2024-02-01,Sample City C,Area 01,Violence (aggregate),6
+2024-02-01,Sample City C,Area 02,Property,18
+2024-02-01,Sample City C,Area 02,Traffic,18
+2024-02-01,Sample City C,Area 02,Public Order,16
+2024-02-01,Sample City C,Area 02,Cyber,10
+2024-02-01,Sample City C,Area 02,Violence (aggregate),7
+2024-02-01,Sample City C,Area 03,Property,23
+2024-02-01,Sample City C,Area 03,Traffic,20
+2024-02-01,Sample City C,Area 03,Public Order,11
+2024-02-01,Sample City C,Area 03,Cyber,12
+2024-02-01,Sample City C,Area 03,Violence (aggregate),4
+2024-02-01,Sample City C,Area 04,Property,13
+2024-02-01,Sample City C,Area 04,Traffic,19
+2024-02-01,Sample City C,Area 04,Public Order,16
+2024-02-01,Sample City C,Area 04,Cyber,11
+2024-02-01,Sample City C,Area 04,Violence (aggregate),5
+2024-02-01,Sample City C,Area 05,Property,16
+2024-02-01,Sample City C,Area 05,Traffic,15
+2024-02-01,Sample City C,Area 05,Public Order,7
+2024-02-01,Sample City C,Area 05,Cyber,14
+2024-02-01,Sample City C,Area 05,Violence (aggregate),5
+2024-02-01,Sample City C,Area 06,Property,29
+2024-02-01,Sample City C,Area 06,Traffic,18
+2024-02-01,Sample City C,Area 06,Public Order,12
+2024-02-01,Sample City C,Area 06,Cyber,3
+2024-02-01,Sample City C,Area 06,Violence (aggregate),8
+2024-02-01,Sample City C,Area 07,Property,19
+2024-02-01,Sample City C,Area 07,Traffic,15
+2024-02-01,Sample City C,Area 07,Public Order,9
+2024-02-01,Sample City C,Area 07,Cyber,7
+2024-02-01,Sample City C,Area 07,Violence (aggregate),6
+2024-02-01,Sample City C,Area 08,Property,17
+2024-02-01,Sample City C,Area 08,Traffic,21
+2024-02-01,Sample City C,Area 08,Public Order,16
+2024-02-01,Sample City C,Area 08,Cyber,12
+2024-02-01,Sample City C,Area 08,Violence (aggregate),5
+2024-03-01,Sample City A,Area 01,Property,27
+2024-03-01,Sample City A,Area 01,Traffic,16
+2024-03-01,Sample City A,Area 01,Public Order,10
+2024-03-01,Sample City A,Area 01,Cyber,11
+2024-03-01,Sample City A,Area 01,Violence (aggregate),4
+2024-03-01,Sample City A,Area 02,Property,22
+2024-03-01,Sample City A,Area 02,Traffic,14
+2024-03-01,Sample City A,Area 02,Public Order,16
+2024-03-01,Sample City A,Area 02,Cyber,6
+2024-03-01,Sample City A,Area 02,Violence (aggregate),3
+2024-03-01,Sample City A,Area 03,Property,21
+2024-03-01,Sample City A,Area 03,Traffic,15
+2024-03-01,Sample City A,Area 03,Public Order,9
+2024-03-01,Sample City A,Area 03,Cyber,12
+2024-03-01,Sample City A,Area 03,Violence (aggregate),8
+2024-03-01,Sample City A,Area 04,Property,18
+2024-03-01,Sample City A,Area 04,Traffic,23
+2024-03-01,Sample City A,Area 04,Public Order,11
+2024-03-01,Sample City A,Area 04,Cyber,7
+2024-03-01,Sample City A,Area 04,Violence (aggregate),3
+2024-03-01,Sample City A,Area 05,Property,20
+2024-03-01,Sample City A,Area 05,Traffic,32
+2024-03-01,Sample City A,Area 05,Public Order,12
+2024-03-01,Sample City A,Area 05,Cyber,6
+2024-03-01,Sample City A,Area 05,Violence (aggregate),5
+2024-03-01,Sample City A,Area 06,Property,16
+2024-03-01,Sample City A,Area 06,Traffic,25
+2024-03-01,Sample City A,Area 06,Public Order,10
+2024-03-01,Sample City A,Area 06,Cyber,6
+2024-03-01,Sample City A,Area 06,Violence (aggregate),14
+2024-03-01,Sample City A,Area 07,Property,20
+2024-03-01,Sample City A,Area 07,Traffic,16
+2024-03-01,Sample City A,Area 07,Public Order,10
+2024-03-01,Sample City A,Area 07,Cyber,5
+2024-03-01,Sample City A,Area 07,Violence (aggregate),5
+2024-03-01,Sample City A,Area 08,Property,12
+2024-03-01,Sample City A,Area 08,Traffic,18
+2024-03-01,Sample City A,Area 08,Public Order,11
+2024-03-01,Sample City A,Area 08,Cyber,8
+2024-03-01,Sample City A,Area 08,Violence (aggregate),8
+2024-03-01,Sample City B,Area 01,Property,13
+2024-03-01,Sample City B,Area 01,Traffic,10
+2024-03-01,Sample City B,Area 01,Public Order,10
+2024-03-01,Sample City B,Area 01,Cyber,6
+2024-03-01,Sample City B,Area 01,Violence (aggregate),11
+2024-03-01,Sample City B,Area 02,Property,16
+2024-03-01,Sample City B,Area 02,Traffic,14
+2024-03-01,Sample City B,Area 02,Public Order,9
+2024-03-01,Sample City B,Area 02,Cyber,8
+2024-03-01,Sample City B,Area 02,Violence (aggregate),3
+2024-03-01,Sample City B,Area 03,Property,14
+2024-03-01,Sample City B,Area 03,Traffic,15
+2024-03-01,Sample City B,Area 03,Public Order,9
+2024-03-01,Sample City B,Area 03,Cyber,6
+2024-03-01,Sample City B,Area 03,Violence (aggregate),4
+2024-03-01,Sample City B,Area 04,Property,25
+2024-03-01,Sample City B,Area 04,Traffic,18
+2024-03-01,Sample City B,Area 04,Public Order,4
+2024-03-01,Sample City B,Area 04,Cyber,10
+2024-03-01,Sample City B,Area 04,Violence (aggregate),6
+2024-03-01,Sample City B,Area 05,Property,12
+2024-03-01,Sample City B,Area 05,Traffic,13
+2024-03-01,Sample City B,Area 05,Public Order,9
+2024-03-01,Sample City B,Area 05,Cyber,8
+2024-03-01,Sample City B,Area 05,Violence (aggregate),2
+2024-03-01,Sample City B,Area 06,Property,17
+2024-03-01,Sample City B,Area 06,Traffic,8
+2024-03-01,Sample City B,Area 06,Public Order,11
+2024-03-01,Sample City B,Area 06,Cyber,6
+2024-03-01,Sample City B,Area 06,Violence (aggregate),6
+2024-03-01,Sample City B,Area 07,Property,14
+2024-03-01,Sample City B,Area 07,Traffic,13
+2024-03-01,Sample City B,Area 07,Public Order,6
+2024-03-01,Sample City B,Area 07,Cyber,7
+2024-03-01,Sample City B,Area 07,Violence (aggregate),8
+2024-03-01,Sample City B,Area 08,Property,21
+2024-03-01,Sample City B,Area 08,Traffic,12
+2024-03-01,Sample City B,Area 08,Public Order,11
+2024-03-01,Sample City B,Area 08,Cyber,12
+2024-03-01,Sample City B,Area 08,Violence (aggregate),8
+2024-03-01,Sample City C,Area 01,Property,30
+2024-03-01,Sample City C,Area 01,Traffic,16
+2024-03-01,Sample City C,Area 01,Public Order,13
+2024-03-01,Sample City C,Area 01,Cyber,6
+2024-03-01,Sample City C,Area 01,Violence (aggregate),9
+2024-03-01,Sample City C,Area 02,Property,28
+2024-03-01,Sample City C,Area 02,Traffic,24
+2024-03-01,Sample City C,Area 02,Public Order,12
+2024-03-01,Sample City C,Area 02,Cyber,12
+2024-03-01,Sample City C,Area 02,Violence (aggregate),2
+2024-03-01,Sample City C,Area 03,Property,18
+2024-03-01,Sample City C,Area 03,Traffic,21
+2024-03-01,Sample City C,Area 03,Public Order,14
+2024-03-01,Sample City C,Area 03,Cyber,8
+2024-03-01,Sample City C,Area 03,Violence (aggregate),7
+2024-03-01,Sample City C,Area 04,Property,21
+2024-03-01,Sample City C,Area 04,Traffic,17
+2024-03-01,Sample City C,Area 04,Public Order,13
+2024-03-01,Sample City C,Area 04,Cyber,8
+2024-03-01,Sample City C,Area 04,Violence (aggregate),9
+2024-03-01,Sample City C,Area 05,Property,33
+2024-03-01,Sample City C,Area 05,Traffic,21
+2024-03-01,Sample City C,Area 05,Public Order,15
+2024-03-01,Sample City C,Area 05,Cyber,10
+2024-03-01,Sample City C,Area 05,Violence (aggregate),5
+2024-03-01,Sample City C,Area 06,Property,34
+2024-03-01,Sample City C,Area 06,Traffic,22
+2024-03-01,Sample City C,Area 06,Public Order,14
+2024-03-01,Sample City C,Area 06,Cyber,14
+2024-03-01,Sample City C,Area 06,Violence (aggregate),13
+2024-03-01,Sample City C,Area 07,Property,25
+2024-03-01,Sample City C,Area 07,Traffic,20
+2024-03-01,Sample City C,Area 07,Public Order,11
+2024-03-01,Sample City C,Area 07,Cyber,9
+2024-03-01,Sample City C,Area 07,Violence (aggregate),4
+2024-03-01,Sample City C,Area 08,Property,14
+2024-03-01,Sample City C,Area 08,Traffic,15
+2024-03-01,Sample City C,Area 08,Public Order,12
+2024-03-01,Sample City C,Area 08,Cyber,6
+2024-03-01,Sample City C,Area 08,Violence (aggregate),8
+2024-04-01,Sample City A,Area 01,Property,19
+2024-04-01,Sample City A,Area 01,Traffic,8
+2024-04-01,Sample City A,Area 01,Public Order,12
+2024-04-01,Sample City A,Area 01,Cyber,10
+2024-04-01,Sample City A,Area 01,Violence (aggregate),6
+2024-04-01,Sample City A,Area 02,Property,29
+2024-04-01,Sample City A,Area 02,Traffic,19
+2024-04-01,Sample City A,Area 02,Public Order,10
+2024-04-01,Sample City A,Area 02,Cyber,9
+2024-04-01,Sample City A,Area 02,Violence (aggregate),6
+2024-04-01,Sample City A,Area 03,Property,27
+2024-04-01,Sample City A,Area 03,Traffic,22
+2024-04-01,Sample City A,Area 03,Public Order,8
+2024-04-01,Sample City A,Area 03,Cyber,5
+2024-04-01,Sample City A,Area 03,Violence (aggregate),10
+2024-04-01,Sample City A,Area 04,Property,27
+2024-04-01,Sample City A,Area 04,Traffic,12
+2024-04-01,Sample City A,Area 04,Public Order,12
+2024-04-01,Sample City A,Area 04,Cyber,6
+2024-04-01,Sample City A,Area 04,Violence (aggregate),4
+2024-04-01,Sample City A,Area 05,Property,17
+2024-04-01,Sample City A,Area 05,Traffic,16
+2024-04-01,Sample City A,Area 05,Public Order,9
+2024-04-01,Sample City A,Area 05,Cyber,5
+2024-04-01,Sample City A,Area 05,Violence (aggregate),5
+2024-04-01,Sample City A,Area 06,Property,25
+2024-04-01,Sample City A,Area 06,Traffic,18
+2024-04-01,Sample City A,Area 06,Public Order,14
+2024-04-01,Sample City A,Area 06,Cyber,7
+2024-04-01,Sample City A,Area 06,Violence (aggregate),6
+2024-04-01,Sample City A,Area 07,Property,27
+2024-04-01,Sample City A,Area 07,Traffic,16
+2024-04-01,Sample City A,Area 07,Public Order,21
+2024-04-01,Sample City A,Area 07,Cyber,5
+2024-04-01,Sample City A,Area 07,Violence (aggregate),6
+2024-04-01,Sample City A,Area 08,Property,26
+2024-04-01,Sample City A,Area 08,Traffic,15
+2024-04-01,Sample City A,Area 08,Public Order,10
+2024-04-01,Sample City A,Area 08,Cyber,10
+2024-04-01,Sample City A,Area 08,Violence (aggregate),4
+2024-04-01,Sample City B,Area 01,Property,24
+2024-04-01,Sample City B,Area 01,Traffic,4
+2024-04-01,Sample City B,Area 01,Public Order,4
+2024-04-01,Sample City B,Area 01,Cyber,4
+2024-04-01,Sample City B,Area 01,Violence (aggregate),1
+2024-04-01,Sample City B,Area 02,Property,24
+2024-04-01,Sample City B,Area 02,Traffic,14
+2024-04-01,Sample City B,Area 02,Public Order,12
+2024-04-01,Sample City B,Area 02,Cyber,6
+2024-04-01,Sample City B,Area 02,Violence (aggregate),2
+2024-04-01,Sample City B,Area 03,Property,16
+2024-04-01,Sample City B,Area 03,Traffic,13
+2024-04-01,Sample City B,Area 03,Public Order,9
+2024-04-01,Sample City B,Area 03,Cyber,9
+2024-04-01,Sample City B,Area 03,Violence (aggregate),6
+2024-04-01,Sample City B,Area 04,Property,17
+2024-04-01,Sample City B,Area 04,Traffic,18
+2024-04-01,Sample City B,Area 04,Public Order,9
+2024-04-01,Sample City B,Area 04,Cyber,6
+2024-04-01,Sample City B,Area 04,Violence (aggregate),2
+2024-04-01,Sample City B,Area 05,Property,14
+2024-04-01,Sample City B,Area 05,Traffic,13
+2024-04-01,Sample City B,Area 05,Public Order,5
+2024-04-01,Sample City B,Area 05,Cyber,7
+2024-04-01,Sample City B,Area 05,Violence (aggregate),4
+2024-04-01,Sample City B,Area 06,Property,15
+2024-04-01,Sample City B,Area 06,Traffic,13
+2024-04-01,Sample City B,Area 06,Public Order,12
+2024-04-01,Sample City B,Area 06,Cyber,6
+2024-04-01,Sample City B,Area 06,Violence (aggregate),9
+2024-04-01,Sample City B,Area 07,Property,17
+2024-04-01,Sample City B,Area 07,Traffic,13
+2024-04-01,Sample City B,Area 07,Public Order,7
+2024-04-01,Sample City B,Area 07,Cyber,5
+2024-04-01,Sample City B,Area 07,Violence (aggregate),2
+2024-04-01,Sample City B,Area 08,Property,20
+2024-04-01,Sample City B,Area 08,Traffic,14
+2024-04-01,Sample City B,Area 08,Public Order,8
+2024-04-01,Sample City B,Area 08,Cyber,6
+2024-04-01,Sample City B,Area 08,Violence (aggregate),2
+2024-04-01,Sample City C,Area 01,Property,19
+2024-04-01,Sample City C,Area 01,Traffic,21
+2024-04-01,Sample City C,Area 01,Public Order,13
+2024-04-01,Sample City C,Area 01,Cyber,8
+2024-04-01,Sample City C,Area 01,Violence (aggregate),4
+2024-04-01,Sample City C,Area 02,Property,16
+2024-04-01,Sample City C,Area 02,Traffic,16
+2024-04-01,Sample City C,Area 02,Public Order,11
+2024-04-01,Sample City C,Area 02,Cyber,10
+2024-04-01,Sample City C,Area 02,Violence (aggregate),6
+2024-04-01,Sample City C,Area 03,Property,22
+2024-04-01,Sample City C,Area 03,Traffic,26
+2024-04-01,Sample City C,Area 03,Public Order,16
+2024-04-01,Sample City C,Area 03,Cyber,2
+2024-04-01,Sample City C,Area 03,Violence (aggregate),5
+2024-04-01,Sample City C,Area 04,Property,28
+2024-04-01,Sample City C,Area 04,Traffic,15
+2024-04-01,Sample City C,Area 04,Public Order,12
+2024-04-01,Sample City C,Area 04,Cyber,14
+2024-04-01,Sample City C,Area 04,Violence (aggregate),4
+2024-04-01,Sample City C,Area 05,Property,19
+2024-04-01,Sample City C,Area 05,Traffic,23
+2024-04-01,Sample City C,Area 05,Public Order,14
+2024-04-01,Sample City C,Area 05,Cyber,15
+2024-04-01,Sample City C,Area 05,Violence (aggregate),7
+2024-04-01,Sample City C,Area 06,Property,28
+2024-04-01,Sample City C,Area 06,Traffic,20
+2024-04-01,Sample City C,Area 06,Public Order,7
+2024-04-01,Sample City C,Area 06,Cyber,13
+2024-04-01,Sample City C,Area 06,Violence (aggregate),4
+2024-04-01,Sample City C,Area 07,Property,22
+2024-04-01,Sample City C,Area 07,Traffic,20
+2024-04-01,Sample City C,Area 07,Public Order,7
+2024-04-01,Sample City C,Area 07,Cyber,12
+2024-04-01,Sample City C,Area 07,Violence (aggregate),7
+2024-04-01,Sample City C,Area 08,Property,33
+2024-04-01,Sample City C,Area 08,Traffic,22
+2024-04-01,Sample City C,Area 08,Public Order,11
+2024-04-01,Sample City C,Area 08,Cyber,6
+2024-04-01,Sample City C,Area 08,Violence (aggregate),9
+2024-05-01,Sample City A,Area 01,Property,21
+2024-05-01,Sample City A,Area 01,Traffic,19
+2024-05-01,Sample City A,Area 01,Public Order,9
+2024-05-01,Sample City A,Area 01,Cyber,10
+2024-05-01,Sample City A,Area 01,Violence (aggregate),3
+2024-05-01,Sample City A,Area 02,Property,22
+2024-05-01,Sample City A,Area 02,Traffic,16
+2024-05-01,Sample City A,Area 02,Public Order,5
+2024-05-01,Sample City A,Area 02,Cyber,9
+2024-05-01,Sample City A,Area 02,Violence (aggregate),3
+2024-05-01,Sample City A,Area 03,Property,19
+2024-05-01,Sample City A,Area 03,Traffic,12
+2024-05-01,Sample City A,Area 03,Public Order,12
+2024-05-01,Sample City A,Area 03,Cyber,5
+2024-05-01,Sample City A,Area 03,Violence (aggregate),8
+2024-05-01,Sample City A,Area 04,Property,26
+2024-05-01,Sample City A,Area 04,Traffic,26
+2024-05-01,Sample City A,Area 04,Public Order,11
+2024-05-01,Sample City A,Area 04,Cyber,10
+2024-05-01,Sample City A,Area 04,Violence (aggregate),12
+2024-05-01,Sample City A,Area 05,Property,16
+2024-05-01,Sample City A,Area 05,Traffic,15
+2024-05-01,Sample City A,Area 05,Public Order,11
+2024-05-01,Sample City A,Area 05,Cyber,11
+2024-05-01,Sample City A,Area 05,Violence (aggregate),8
+2024-05-01,Sample City A,Area 06,Property,24
+2024-05-01,Sample City A,Area 06,Traffic,15
+2024-05-01,Sample City A,Area 06,Public Order,12
+2024-05-01,Sample City A,Area 06,Cyber,5
+2024-05-01,Sample City A,Area 06,Violence (aggregate),6
+2024-05-01,Sample City A,Area 07,Property,24
+2024-05-01,Sample City A,Area 07,Traffic,15
+2024-05-01,Sample City A,Area 07,Public Order,4
+2024-05-01,Sample City A,Area 07,Cyber,7
+2024-05-01,Sample City A,Area 07,Violence (aggregate),5
+2024-05-01,Sample City A,Area 08,Property,22
+2024-05-01,Sample City A,Area 08,Traffic,17
+2024-05-01,Sample City A,Area 08,Public Order,12
+2024-05-01,Sample City A,Area 08,Cyber,6
+2024-05-01,Sample City A,Area 08,Violence (aggregate),4
+2024-05-01,Sample City B,Area 01,Property,18
+2024-05-01,Sample City B,Area 01,Traffic,20
+2024-05-01,Sample City B,Area 01,Public Order,12
+2024-05-01,Sample City B,Area 01,Cyber,5
+2024-05-01,Sample City B,Area 01,Violence (aggregate),1
+2024-05-01,Sample City B,Area 02,Property,21
+2024-05-01,Sample City B,Area 02,Traffic,4
+2024-05-01,Sample City B,Area 02,Public Order,8
+2024-05-01,Sample City B,Area 02,Cyber,8
+2024-05-01,Sample City B,Area 02,Violence (aggregate),6
+2024-05-01,Sample City B,Area 03,Property,19
+2024-05-01,Sample City B,Area 03,Traffic,12
+2024-05-01,Sample City B,Area 03,Public Order,6
+2024-05-01,Sample City B,Area 03,Cyber,10
+2024-05-01,Sample City B,Area 03,Violence (aggregate),3
+2024-05-01,Sample City B,Area 04,Property,15
+2024-05-01,Sample City B,Area 04,Traffic,20
+2024-05-01,Sample City B,Area 04,Public Order,4
+2024-05-01,Sample City B,Area 04,Cyber,4
+2024-05-01,Sample City B,Area 04,Violence (aggregate),2
+2024-05-01,Sample City B,Area 05,Property,14
+2024-05-01,Sample City B,Area 05,Traffic,10
+2024-05-01,Sample City B,Area 05,Public Order,8
+2024-05-01,Sample City B,Area 05,Cyber,8
+2024-05-01,Sample City B,Area 05,Violence (aggregate),6
+2024-05-01,Sample City B,Area 06,Property,16
+2024-05-01,Sample City B,Area 06,Traffic,13
+2024-05-01,Sample City B,Area 06,Public Order,5
+2024-05-01,Sample City B,Area 06,Cyber,5
+2024-05-01,Sample City B,Area 06,Violence (aggregate),6
+2024-05-01,Sample City B,Area 07,Property,15
+2024-05-01,Sample City B,Area 07,Traffic,7
+2024-05-01,Sample City B,Area 07,Public Order,4
+2024-05-01,Sample City B,Area 07,Cyber,8
+2024-05-01,Sample City B,Area 07,Violence (aggregate),4
+2024-05-01,Sample City B,Area 08,Property,10
+2024-05-01,Sample City B,Area 08,Traffic,10
+2024-05-01,Sample City B,Area 08,Public Order,6
+2024-05-01,Sample City B,Area 08,Cyber,9
+2024-05-01,Sample City B,Area 08,Violence (aggregate),2
+2024-05-01,Sample City C,Area 01,Property,13
+2024-05-01,Sample City C,Area 01,Traffic,14
+2024-05-01,Sample City C,Area 01,Public Order,9
+2024-05-01,Sample City C,Area 01,Cyber,10
+2024-05-01,Sample City C,Area 01,Violence (aggregate),5
+2024-05-01,Sample City C,Area 02,Property,29
+2024-05-01,Sample City C,Area 02,Traffic,21
+2024-05-01,Sample City C,Area 02,Public Order,6
+2024-05-01,Sample City C,Area 02,Cyber,9
+2024-05-01,Sample City C,Area 02,Violence (aggregate),4
+2024-05-01,Sample City C,Area 03,Property,24
+2024-05-01,Sample City C,Area 03,Traffic,14
+2024-05-01,Sample City C,Area 03,Public Order,10
+2024-05-01,Sample City C,Area 03,Cyber,14
+2024-05-01,Sample City C,Area 03,Violence (aggregate),5
+2024-05-01,Sample City C,Area 04,Property,29
+2024-05-01,Sample City C,Area 04,Traffic,18
+2024-05-01,Sample City C,Area 04,Public Order,8
+2024-05-01,Sample City C,Area 04,Cyber,10
+2024-05-01,Sample City C,Area 04,Violence (aggregate),6
+2024-05-01,Sample City C,Area 05,Property,22
+2024-05-01,Sample City C,Area 05,Traffic,30
+2024-05-01,Sample City C,Area 05,Public Order,4
+2024-05-01,Sample City C,Area 05,Cyber,11
+2024-05-01,Sample City C,Area 05,Violence (aggregate),7
+2024-05-01,Sample City C,Area 06,Property,25
+2024-05-01,Sample City C,Area 06,Traffic,16
+2024-05-01,Sample City C,Area 06,Public Order,9
+2024-05-01,Sample City C,Area 06,Cyber,9
+2024-05-01,Sample City C,Area 06,Violence (aggregate),4
+2024-05-01,Sample City C,Area 07,Property,27
+2024-05-01,Sample City C,Area 07,Traffic,16
+2024-05-01,Sample City C,Area 07,Public Order,15
+2024-05-01,Sample City C,Area 07,Cyber,4
+2024-05-01,Sample City C,Area 07,Violence (aggregate),4
+2024-05-01,Sample City C,Area 08,Property,14
+2024-05-01,Sample City C,Area 08,Traffic,26
+2024-05-01,Sample City C,Area 08,Public Order,7
+2024-05-01,Sample City C,Area 08,Cyber,10
+2024-05-01,Sample City C,Area 08,Violence (aggregate),3
+2024-06-01,Sample City A,Area 01,Property,15
+2024-06-01,Sample City A,Area 01,Traffic,11
+2024-06-01,Sample City A,Area 01,Public Order,6
+2024-06-01,Sample City A,Area 01,Cyber,6
+2024-06-01,Sample City A,Area 01,Violence (aggregate),7
+2024-06-01,Sample City A,Area 02,Property,10
+2024-06-01,Sample City A,Area 02,Traffic,9
+2024-06-01,Sample City A,Area 02,Public Order,7
+2024-06-01,Sample City A,Area 02,Cyber,8
+2024-06-01,Sample City A,Area 02,Violence (aggregate),5
+2024-06-01,Sample City A,Area 03,Property,13
+2024-06-01,Sample City A,Area 03,Traffic,24
+2024-06-01,Sample City A,Area 03,Public Order,11
+2024-06-01,Sample City A,Area 03,Cyber,6
+2024-06-01,Sample City A,Area 03,Violence (aggregate),3
+2024-06-01,Sample City A,Area 04,Property,21
+2024-06-01,Sample City A,Area 04,Traffic,15
+2024-06-01,Sample City A,Area 04,Public Order,13
+2024-06-01,Sample City A,Area 04,Cyber,3
+2024-06-01,Sample City A,Area 04,Violence (aggregate),4
+2024-06-01,Sample City A,Area 05,Property,11
+2024-06-01,Sample City A,Area 05,Traffic,13
+2024-06-01,Sample City A,Area 05,Public Order,10
+2024-06-01,Sample City A,Area 05,Cyber,4
+2024-06-01,Sample City A,Area 05,Violence (aggregate),6
+2024-06-01,Sample City A,Area 06,Property,10
+2024-06-01,Sample City A,Area 06,Traffic,9
+2024-06-01,Sample City A,Area 06,Public Order,9
+2024-06-01,Sample City A,Area 06,Cyber,4
+2024-06-01,Sample City A,Area 06,Violence (aggregate),6
+2024-06-01,Sample City A,Area 07,Property,23
+2024-06-01,Sample City A,Area 07,Traffic,9
+2024-06-01,Sample City A,Area 07,Public Order,7
+2024-06-01,Sample City A,Area 07,Cyber,8
+2024-06-01,Sample City A,Area 07,Violence (aggregate),6
+2024-06-01,Sample City A,Area 08,Property,17
+2024-06-01,Sample City A,Area 08,Traffic,10
+2024-06-01,Sample City A,Area 08,Public Order,9
+2024-06-01,Sample City A,Area 08,Cyber,8
+2024-06-01,Sample City A,Area 08,Violence (aggregate),3
+2024-06-01,Sample City B,Area 01,Property,17
+2024-06-01,Sample City B,Area 01,Traffic,12
+2024-06-01,Sample City B,Area 01,Public Order,7
+2024-06-01,Sample City B,Area 01,Cyber,3
+2024-06-01,Sample City B,Area 01,Violence (aggregate),5
+2024-06-01,Sample City B,Area 02,Property,16
+2024-06-01,Sample City B,Area 02,Traffic,8
+2024-06-01,Sample City B,Area 02,Public Order,8
+2024-06-01,Sample City B,Area 02,Cyber,3
+2024-06-01,Sample City B,Area 02,Violence (aggregate),3
+2024-06-01,Sample City B,Area 03,Property,13
+2024-06-01,Sample City B,Area 03,Traffic,10
+2024-06-01,Sample City B,Area 03,Public Order,5
+2024-06-01,Sample City B,Area 03,Cyber,5
+2024-06-01,Sample City B,Area 03,Violence (aggregate),3
+2024-06-01,Sample City B,Area 04,Property,12
+2024-06-01,Sample City B,Area 04,Traffic,15
+2024-06-01,Sample City B,Area 04,Public Order,10
+2024-06-01,Sample City B,Area 04,Cyber,11
+2024-06-01,Sample City B,Area 04,Violence (aggregate),1
+2024-06-01,Sample City B,Area 05,Property,19
+2024-06-01,Sample City B,Area 05,Traffic,14
+2024-06-01,Sample City B,Area 05,Public Order,4
+2024-06-01,Sample City B,Area 05,Cyber,14
+2024-06-01,Sample City B,Area 05,Violence (aggregate),5
+2024-06-01,Sample City B,Area 06,Property,14
+2024-06-01,Sample City B,Area 06,Traffic,7
+2024-06-01,Sample City B,Area 06,Public Order,3
+2024-06-01,Sample City B,Area 06,Cyber,6
+2024-06-01,Sample City B,Area 06,Violence (aggregate),5
+2024-06-01,Sample City B,Area 07,Property,14
+2024-06-01,Sample City B,Area 07,Traffic,12
+2024-06-01,Sample City B,Area 07,Public Order,13
+2024-06-01,Sample City B,Area 07,Cyber,6
+2024-06-01,Sample City B,Area 07,Violence (aggregate),5
+2024-06-01,Sample City B,Area 08,Property,13
+2024-06-01,Sample City B,Area 08,Traffic,11
+2024-06-01,Sample City B,Area 08,Public Order,6
+2024-06-01,Sample City B,Area 08,Cyber,8
+2024-06-01,Sample City B,Area 08,Violence (aggregate),1
+2024-06-01,Sample City C,Area 01,Property,15
+2024-06-01,Sample City C,Area 01,Traffic,13
+2024-06-01,Sample City C,Area 01,Public Order,12
+2024-06-01,Sample City C,Area 01,Cyber,11
+2024-06-01,Sample City C,Area 01,Violence (aggregate),6
+2024-06-01,Sample City C,Area 02,Property,19
+2024-06-01,Sample City C,Area 02,Traffic,18
+2024-06-01,Sample City C,Area 02,Public Order,7
+2024-06-01,Sample City C,Area 02,Cyber,8
+2024-06-01,Sample City C,Area 02,Violence (aggregate),3
+2024-06-01,Sample City C,Area 03,Property,27
+2024-06-01,Sample City C,Area 03,Traffic,23
+2024-06-01,Sample City C,Area 03,Public Order,8
+2024-06-01,Sample City C,Area 03,Cyber,7
+2024-06-01,Sample City C,Area 03,Violence (aggregate),5
+2024-06-01,Sample City C,Area 04,Property,24
+2024-06-01,Sample City C,Area 04,Traffic,16
+2024-06-01,Sample City C,Area 04,Public Order,7
+2024-06-01,Sample City C,Area 04,Cyber,6
+2024-06-01,Sample City C,Area 04,Violence (aggregate),4
+2024-06-01,Sample City C,Area 05,Property,27
+2024-06-01,Sample City C,Area 05,Traffic,18
+2024-06-01,Sample City C,Area 05,Public Order,4
+2024-06-01,Sample City C,Area 05,Cyber,21
+2024-06-01,Sample City C,Area 05,Violence (aggregate),11
+2024-06-01,Sample City C,Area 06,Property,16
+2024-06-01,Sample City C,Area 06,Traffic,22
+2024-06-01,Sample City C,Area 06,Public Order,8
+2024-06-01,Sample City C,Area 06,Cyber,7
+2024-06-01,Sample City C,Area 06,Violence (aggregate),6
+2024-06-01,Sample City C,Area 07,Property,17
+2024-06-01,Sample City C,Area 07,Traffic,21
+2024-06-01,Sample City C,Area 07,Public Order,9
+2024-06-01,Sample City C,Area 07,Cyber,14
+2024-06-01,Sample City C,Area 07,Violence (aggregate),7
+2024-06-01,Sample City C,Area 08,Property,21
+2024-06-01,Sample City C,Area 08,Traffic,19
+2024-06-01,Sample City C,Area 08,Public Order,9
+2024-06-01,Sample City C,Area 08,Cyber,3
+2024-06-01,Sample City C,Area 08,Violence (aggregate),1
+2024-07-01,Sample City A,Area 01,Property,18
+2024-07-01,Sample City A,Area 01,Traffic,14
+2024-07-01,Sample City A,Area 01,Public Order,9
+2024-07-01,Sample City A,Area 01,Cyber,5
+2024-07-01,Sample City A,Area 01,Violence (aggregate),6
+2024-07-01,Sample City A,Area 02,Property,16
+2024-07-01,Sample City A,Area 02,Traffic,11
+2024-07-01,Sample City A,Area 02,Public Order,11
+2024-07-01,Sample City A,Area 02,Cyber,6
+2024-07-01,Sample City A,Area 02,Violence (aggregate),2
+2024-07-01,Sample City A,Area 03,Property,14
+2024-07-01,Sample City A,Area 03,Traffic,11
+2024-07-01,Sample City A,Area 03,Public Order,6
+2024-07-01,Sample City A,Area 03,Cyber,2
+2024-07-01,Sample City A,Area 03,Violence (aggregate),6
+2024-07-01,Sample City A,Area 04,Property,24
+2024-07-01,Sample City A,Area 04,Traffic,9
+2024-07-01,Sample City A,Area 04,Public Order,8
+2024-07-01,Sample City A,Area 04,Cyber,13
+2024-07-01,Sample City A,Area 04,Violence (aggregate),5
+2024-07-01,Sample City A,Area 05,Property,22
+2024-07-01,Sample City A,Area 05,Traffic,20
+2024-07-01,Sample City A,Area 05,Public Order,8
+2024-07-01,Sample City A,Area 05,Cyber,5
+2024-07-01,Sample City A,Area 05,Violence (aggregate),2
+2024-07-01,Sample City A,Area 06,Property,18
+2024-07-01,Sample City A,Area 06,Traffic,19
+2024-07-01,Sample City A,Area 06,Public Order,8
+2024-07-01,Sample City A,Area 06,Cyber,5
+2024-07-01,Sample City A,Area 06,Violence (aggregate),3
+2024-07-01,Sample City A,Area 07,Property,16
+2024-07-01,Sample City A,Area 07,Traffic,13
+2024-07-01,Sample City A,Area 07,Public Order,5
+2024-07-01,Sample City A,Area 07,Cyber,4
+2024-07-01,Sample City A,Area 07,Violence (aggregate),4
+2024-07-01,Sample City A,Area 08,Property,13
+2024-07-01,Sample City A,Area 08,Traffic,7
+2024-07-01,Sample City A,Area 08,Public Order,3
+2024-07-01,Sample City A,Area 08,Cyber,7
+2024-07-01,Sample City A,Area 08,Violence (aggregate),3
+2024-07-01,Sample City B,Area 01,Property,10
+2024-07-01,Sample City B,Area 01,Traffic,17
+2024-07-01,Sample City B,Area 01,Public Order,6
+2024-07-01,Sample City B,Area 01,Cyber,9
+2024-07-01,Sample City B,Area 01,Violence (aggregate),3
+2024-07-01,Sample City B,Area 02,Property,12
+2024-07-01,Sample City B,Area 02,Traffic,15
+2024-07-01,Sample City B,Area 02,Public Order,7
+2024-07-01,Sample City B,Area 02,Cyber,9
+2024-07-01,Sample City B,Area 02,Violence (aggregate),6
+2024-07-01,Sample City B,Area 03,Property,8
+2024-07-01,Sample City B,Area 03,Traffic,9
+2024-07-01,Sample City B,Area 03,Public Order,6
+2024-07-01,Sample City B,Area 03,Cyber,5
+2024-07-01,Sample City B,Area 03,Violence (aggregate),5
+2024-07-01,Sample City B,Area 04,Property,14
+2024-07-01,Sample City B,Area 04,Traffic,7
+2024-07-01,Sample City B,Area 04,Public Order,9
+2024-07-01,Sample City B,Area 04,Cyber,6
+2024-07-01,Sample City B,Area 04,Violence (aggregate),7
+2024-07-01,Sample City B,Area 05,Property,14
+2024-07-01,Sample City B,Area 05,Traffic,9
+2024-07-01,Sample City B,Area 05,Public Order,12
+2024-07-01,Sample City B,Area 05,Cyber,2
+2024-07-01,Sample City B,Area 05,Violence (aggregate),6
+2024-07-01,Sample City B,Area 06,Property,12
+2024-07-01,Sample City B,Area 06,Traffic,8
+2024-07-01,Sample City B,Area 06,Public Order,8
+2024-07-01,Sample City B,Area 06,Cyber,3
+2024-07-01,Sample City B,Area 06,Violence (aggregate),5
+2024-07-01,Sample City B,Area 07,Property,13
+2024-07-01,Sample City B,Area 07,Traffic,19
+2024-07-01,Sample City B,Area 07,Public Order,12
+2024-07-01,Sample City B,Area 07,Cyber,3
+2024-07-01,Sample City B,Area 07,Violence (aggregate),3
+2024-07-01,Sample City B,Area 08,Property,17
+2024-07-01,Sample City B,Area 08,Traffic,11
+2024-07-01,Sample City B,Area 08,Public Order,5
+2024-07-01,Sample City B,Area 08,Cyber,4
+2024-07-01,Sample City B,Area 08,Violence (aggregate),3
+2024-07-01,Sample City C,Area 01,Property,18
+2024-07-01,Sample City C,Area 01,Traffic,16
+2024-07-01,Sample City C,Area 01,Public Order,6
+2024-07-01,Sample City C,Area 01,Cyber,6
+2024-07-01,Sample City C,Area 01,Violence (aggregate),4
+2024-07-01,Sample City C,Area 02,Property,14
+2024-07-01,Sample City C,Area 02,Traffic,21
+2024-07-01,Sample City C,Area 02,Public Order,9
+2024-07-01,Sample City C,Area 02,Cyber,6
+2024-07-01,Sample City C,Area 02,Violence (aggregate),3
+2024-07-01,Sample City C,Area 03,Property,16
+2024-07-01,Sample City C,Area 03,Traffic,18
+2024-07-01,Sample City C,Area 03,Public Order,12
+2024-07-01,Sample City C,Area 03,Cyber,4
+2024-07-01,Sample City C,Area 03,Violence (aggregate),6
+2024-07-01,Sample City C,Area 04,Property,10
+2024-07-01,Sample City C,Area 04,Traffic,17
+2024-07-01,Sample City C,Area 04,Public Order,9
+2024-07-01,Sample City C,Area 04,Cyber,9
+2024-07-01,Sample City C,Area 04,Violence (aggregate),8
+2024-07-01,Sample City C,Area 05,Property,15
+2024-07-01,Sample City C,Area 05,Traffic,8
+2024-07-01,Sample City C,Area 05,Public Order,8
+2024-07-01,Sample City C,Area 05,Cyber,4
+2024-07-01,Sample City C,Area 05,Violence (aggregate),8
+2024-07-01,Sample City C,Area 06,Property,11
+2024-07-01,Sample City C,Area 06,Traffic,13
+2024-07-01,Sample City C,Area 06,Public Order,11
+2024-07-01,Sample City C,Area 06,Cyber,6
+2024-07-01,Sample City C,Area 06,Violence (aggregate),3
+2024-07-01,Sample City C,Area 07,Property,15
+2024-07-01,Sample City C,Area 07,Traffic,13
+2024-07-01,Sample City C,Area 07,Public Order,10
+2024-07-01,Sample City C,Area 07,Cyber,7
+2024-07-01,Sample City C,Area 07,Violence (aggregate),4
+2024-07-01,Sample City C,Area 08,Property,22
+2024-07-01,Sample City C,Area 08,Traffic,13
+2024-07-01,Sample City C,Area 08,Public Order,2
+2024-07-01,Sample City C,Area 08,Cyber,7
+2024-07-01,Sample City C,Area 08,Violence (aggregate),2
+2024-08-01,Sample City A,Area 01,Property,13
+2024-08-01,Sample City A,Area 01,Traffic,17
+2024-08-01,Sample City A,Area 01,Public Order,6
+2024-08-01,Sample City A,Area 01,Cyber,6
+2024-08-01,Sample City A,Area 01,Violence (aggregate),1
+2024-08-01,Sample City A,Area 02,Property,17
+2024-08-01,Sample City A,Area 02,Traffic,13
+2024-08-01,Sample City A,Area 02,Public Order,6
+2024-08-01,Sample City A,Area 02,Cyber,6
+2024-08-01,Sample City A,Area 02,Violence (aggregate),3
+2024-08-01,Sample City A,Area 03,Property,15
+2024-08-01,Sample City A,Area 03,Traffic,13
+2024-08-01,Sample City A,Area 03,Public Order,10
+2024-08-01,Sample City A,Area 03,Cyber,6
+2024-08-01,Sample City A,Area 03,Violence (aggregate),4
+2024-08-01,Sample City A,Area 04,Property,15
+2024-08-01,Sample City A,Area 04,Traffic,12
+2024-08-01,Sample City A,Area 04,Public Order,8
+2024-08-01,Sample City A,Area 04,Cyber,5
+2024-08-01,Sample City A,Area 04,Violence (aggregate),5
+2024-08-01,Sample City A,Area 05,Property,18
+2024-08-01,Sample City A,Area 05,Traffic,10
+2024-08-01,Sample City A,Area 05,Public Order,8
+2024-08-01,Sample City A,Area 05,Cyber,2
+2024-08-01,Sample City A,Area 05,Violence (aggregate),5
+2024-08-01,Sample City A,Area 06,Property,18
+2024-08-01,Sample City A,Area 06,Traffic,10
+2024-08-01,Sample City A,Area 06,Public Order,8
+2024-08-01,Sample City A,Area 06,Cyber,5
+2024-08-01,Sample City A,Area 06,Violence (aggregate),4
+2024-08-01,Sample City A,Area 07,Property,19
+2024-08-01,Sample City A,Area 07,Traffic,12
+2024-08-01,Sample City A,Area 07,Public Order,14
+2024-08-01,Sample City A,Area 07,Cyber,9
+2024-08-01,Sample City A,Area 07,Violence (aggregate),3
+2024-08-01,Sample City A,Area 08,Property,13
+2024-08-01,Sample City A,Area 08,Traffic,12
+2024-08-01,Sample City A,Area 08,Public Order,9
+2024-08-01,Sample City A,Area 08,Cyber,5
+2024-08-01,Sample City A,Area 08,Violence (aggregate),4
+2024-08-01,Sample City B,Area 01,Property,10
+2024-08-01,Sample City B,Area 01,Traffic,7
+2024-08-01,Sample City B,Area 01,Public Order,1
+2024-08-01,Sample City B,Area 01,Cyber,2
+2024-08-01,Sample City B,Area 01,Violence (aggregate),4
+2024-08-01,Sample City B,Area 02,Property,7
+2024-08-01,Sample City B,Area 02,Traffic,9
+2024-08-01,Sample City B,Area 02,Public Order,7
+2024-08-01,Sample City B,Area 02,Cyber,6
+2024-08-01,Sample City B,Area 02,Violence (aggregate),1
+2024-08-01,Sample City B,Area 03,Property,10
+2024-08-01,Sample City B,Area 03,Traffic,6
+2024-08-01,Sample City B,Area 03,Public Order,4
+2024-08-01,Sample City B,Area 03,Cyber,8
+2024-08-01,Sample City B,Area 03,Violence (aggregate),5
+2024-08-01,Sample City B,Area 04,Property,12
+2024-08-01,Sample City B,Area 04,Traffic,10
+2024-08-01,Sample City B,Area 04,Public Order,3
+2024-08-01,Sample City B,Area 04,Cyber,4
+2024-08-01,Sample City B,Area 04,Violence (aggregate),4
+2024-08-01,Sample City B,Area 05,Property,13
+2024-08-01,Sample City B,Area 05,Traffic,6
+2024-08-01,Sample City B,Area 05,Public Order,4
+2024-08-01,Sample City B,Area 05,Cyber,6
+2024-08-01,Sample City B,Area 05,Violence (aggregate),4
+2024-08-01,Sample City B,Area 06,Property,7
+2024-08-01,Sample City B,Area 06,Traffic,7
+2024-08-01,Sample City B,Area 06,Public Order,3
+2024-08-01,Sample City B,Area 06,Cyber,4
+2024-08-01,Sample City B,Area 06,Violence (aggregate),5
+2024-08-01,Sample City B,Area 07,Property,19
+2024-08-01,Sample City B,Area 07,Traffic,10
+2024-08-01,Sample City B,Area 07,Public Order,7
+2024-08-01,Sample City B,Area 07,Cyber,1
+2024-08-01,Sample City B,Area 07,Violence (aggregate),1
+2024-08-01,Sample City B,Area 08,Property,6
+2024-08-01,Sample City B,Area 08,Traffic,12
+2024-08-01,Sample City B,Area 08,Public Order,10
+2024-08-01,Sample City B,Area 08,Cyber,4
+2024-08-01,Sample City B,Area 08,Violence (aggregate),4
+2024-08-01,Sample City C,Area 01,Property,8
+2024-08-01,Sample City C,Area 01,Traffic,13
+2024-08-01,Sample City C,Area 01,Public Order,8
+2024-08-01,Sample City C,Area 01,Cyber,9
+2024-08-01,Sample City C,Area 01,Violence (aggregate),8
+2024-08-01,Sample City C,Area 02,Property,10
+2024-08-01,Sample City C,Area 02,Traffic,9
+2024-08-01,Sample City C,Area 02,Public Order,8
+2024-08-01,Sample City C,Area 02,Cyber,5
+2024-08-01,Sample City C,Area 02,Violence (aggregate),3
+2024-08-01,Sample City C,Area 03,Property,14
+2024-08-01,Sample City C,Area 03,Traffic,20
+2024-08-01,Sample City C,Area 03,Public Order,8
+2024-08-01,Sample City C,Area 03,Cyber,8
+2024-08-01,Sample City C,Area 03,Violence (aggregate),6
+2024-08-01,Sample City C,Area 04,Property,14
+2024-08-01,Sample City C,Area 04,Traffic,14
+2024-08-01,Sample City C,Area 04,Public Order,13
+2024-08-01,Sample City C,Area 04,Cyber,6
+2024-08-01,Sample City C,Area 04,Violence (aggregate),7
+2024-08-01,Sample City C,Area 05,Property,23
+2024-08-01,Sample City C,Area 05,Traffic,13
+2024-08-01,Sample City C,Area 05,Public Order,11
+2024-08-01,Sample City C,Area 05,Cyber,8
+2024-08-01,Sample City C,Area 05,Violence (aggregate),6
+2024-08-01,Sample City C,Area 06,Property,14
+2024-08-01,Sample City C,Area 06,Traffic,11
+2024-08-01,Sample City C,Area 06,Public Order,6
+2024-08-01,Sample City C,Area 06,Cyber,5
+2024-08-01,Sample City C,Area 06,Violence (aggregate),5
+2024-08-01,Sample City C,Area 07,Property,24
+2024-08-01,Sample City C,Area 07,Traffic,12
+2024-08-01,Sample City C,Area 07,Public Order,6
+2024-08-01,Sample City C,Area 07,Cyber,7
+2024-08-01,Sample City C,Area 07,Violence (aggregate),5
+2024-08-01,Sample City C,Area 08,Property,17
+2024-08-01,Sample City C,Area 08,Traffic,16
+2024-08-01,Sample City C,Area 08,Public Order,8
+2024-08-01,Sample City C,Area 08,Cyber,11
+2024-08-01,Sample City C,Area 08,Violence (aggregate),0
+2024-09-01,Sample City A,Area 01,Property,19
+2024-09-01,Sample City A,Area 01,Traffic,12
+2024-09-01,Sample City A,Area 01,Public Order,7
+2024-09-01,Sample City A,Area 01,Cyber,5
+2024-09-01,Sample City A,Area 01,Violence (aggregate),4
+2024-09-01,Sample City A,Area 02,Property,19
+2024-09-01,Sample City A,Area 02,Traffic,13
+2024-09-01,Sample City A,Area 02,Public Order,4
+2024-09-01,Sample City A,Area 02,Cyber,6
+2024-09-01,Sample City A,Area 02,Violence (aggregate),5
+2024-09-01,Sample City A,Area 03,Property,15
+2024-09-01,Sample City A,Area 03,Traffic,11
+2024-09-01,Sample City A,Area 03,Public Order,7
+2024-09-01,Sample City A,Area 03,Cyber,9
+2024-09-01,Sample City A,Area 03,Violence (aggregate),4
+2024-09-01,Sample City A,Area 04,Property,16
+2024-09-01,Sample City A,Area 04,Traffic,12
+2024-09-01,Sample City A,Area 04,Public Order,9
+2024-09-01,Sample City A,Area 04,Cyber,5
+2024-09-01,Sample City A,Area 04,Violence (aggregate),2
+2024-09-01,Sample City A,Area 05,Property,14
+2024-09-01,Sample City A,Area 05,Traffic,10
+2024-09-01,Sample City A,Area 05,Public Order,5
+2024-09-01,Sample City A,Area 05,Cyber,9
+2024-09-01,Sample City A,Area 05,Violence (aggregate),3
+2024-09-01,Sample City A,Area 06,Property,14
+2024-09-01,Sample City A,Area 06,Traffic,5
+2024-09-01,Sample City A,Area 06,Public Order,9
+2024-09-01,Sample City A,Area 06,Cyber,7
+2024-09-01,Sample City A,Area 06,Violence (aggregate),1
+2024-09-01,Sample City A,Area 07,Property,11
+2024-09-01,Sample City A,Area 07,Traffic,12
+2024-09-01,Sample City A,Area 07,Public Order,3
+2024-09-01,Sample City A,Area 07,Cyber,2
+2024-09-01,Sample City A,Area 07,Violence (aggregate),5
+2024-09-01,Sample City A,Area 08,Property,13
+2024-09-01,Sample City A,Area 08,Traffic,13
+2024-09-01,Sample City A,Area 08,Public Order,4
+2024-09-01,Sample City A,Area 08,Cyber,3
+2024-09-01,Sample City A,Area 08,Violence (aggregate),6
+2024-09-01,Sample City B,Area 01,Property,7
+2024-09-01,Sample City B,Area 01,Traffic,6
+2024-09-01,Sample City B,Area 01,Public Order,7
+2024-09-01,Sample City B,Area 01,Cyber,2
+2024-09-01,Sample City B,Area 01,Violence (aggregate),2
+2024-09-01,Sample City B,Area 02,Property,10
+2024-09-01,Sample City B,Area 02,Traffic,8
+2024-09-01,Sample City B,Area 02,Public Order,9
+2024-09-01,Sample City B,Area 02,Cyber,3
+2024-09-01,Sample City B,Area 02,Violence (aggregate),10
+2024-09-01,Sample City B,Area 03,Property,8
+2024-09-01,Sample City B,Area 03,Traffic,11
+2024-09-01,Sample City B,Area 03,Public Order,7
+2024-09-01,Sample City B,Area 03,Cyber,4
+2024-09-01,Sample City B,Area 03,Violence (aggregate),3
+2024-09-01,Sample City B,Area 04,Property,9
+2024-09-01,Sample City B,Area 04,Traffic,8
+2024-09-01,Sample City B,Area 04,Public Order,3
+2024-09-01,Sample City B,Area 04,Cyber,4
+2024-09-01,Sample City B,Area 04,Violence (aggregate),4
+2024-09-01,Sample City B,Area 05,Property,10
+2024-09-01,Sample City B,Area 05,Traffic,9
+2024-09-01,Sample City B,Area 05,Public Order,12
+2024-09-01,Sample City B,Area 05,Cyber,3
+2024-09-01,Sample City B,Area 05,Violence (aggregate),7
+2024-09-01,Sample City B,Area 06,Property,13
+2024-09-01,Sample City B,Area 06,Traffic,11
+2024-09-01,Sample City B,Area 06,Public Order,8
+2024-09-01,Sample City B,Area 06,Cyber,3
+2024-09-01,Sample City B,Area 06,Violence (aggregate),3
+2024-09-01,Sample City B,Area 07,Property,12
+2024-09-01,Sample City B,Area 07,Traffic,9
+2024-09-01,Sample City B,Area 07,Public Order,3
+2024-09-01,Sample City B,Area 07,Cyber,3
+2024-09-01,Sample City B,Area 07,Violence (aggregate),8
+2024-09-01,Sample City B,Area 08,Property,11
+2024-09-01,Sample City B,Area 08,Traffic,10
+2024-09-01,Sample City B,Area 08,Public Order,4
+2024-09-01,Sample City B,Area 08,Cyber,5
+2024-09-01,Sample City B,Area 08,Violence (aggregate),2
+2024-09-01,Sample City C,Area 01,Property,19
+2024-09-01,Sample City C,Area 01,Traffic,18
+2024-09-01,Sample City C,Area 01,Public Order,7
+2024-09-01,Sample City C,Area 01,Cyber,5
+2024-09-01,Sample City C,Area 01,Violence (aggregate),6
+2024-09-01,Sample City C,Area 02,Property,20
+2024-09-01,Sample City C,Area 02,Traffic,16
+2024-09-01,Sample City C,Area 02,Public Order,6
+2024-09-01,Sample City C,Area 02,Cyber,6
+2024-09-01,Sample City C,Area 02,Violence (aggregate),5
+2024-09-01,Sample City C,Area 03,Property,15
+2024-09-01,Sample City C,Area 03,Traffic,10
+2024-09-01,Sample City C,Area 03,Public Order,11
+2024-09-01,Sample City C,Area 03,Cyber,8
+2024-09-01,Sample City C,Area 03,Violence (aggregate),9
+2024-09-01,Sample City C,Area 04,Property,14
+2024-09-01,Sample City C,Area 04,Traffic,12
+2024-09-01,Sample City C,Area 04,Public Order,8
+2024-09-01,Sample City C,Area 04,Cyber,5
+2024-09-01,Sample City C,Area 04,Violence (aggregate),2
+2024-09-01,Sample City C,Area 05,Property,17
+2024-09-01,Sample City C,Area 05,Traffic,12
+2024-09-01,Sample City C,Area 05,Public Order,16
+2024-09-01,Sample City C,Area 05,Cyber,4
+2024-09-01,Sample City C,Area 05,Violence (aggregate),4
+2024-09-01,Sample City C,Area 06,Property,24
+2024-09-01,Sample City C,Area 06,Traffic,15
+2024-09-01,Sample City C,Area 06,Public Order,8
+2024-09-01,Sample City C,Area 06,Cyber,6
+2024-09-01,Sample City C,Area 06,Violence (aggregate),1
+2024-09-01,Sample City C,Area 07,Property,18
+2024-09-01,Sample City C,Area 07,Traffic,17
+2024-09-01,Sample City C,Area 07,Public Order,5
+2024-09-01,Sample City C,Area 07,Cyber,5
+2024-09-01,Sample City C,Area 07,Violence (aggregate),6
+2024-09-01,Sample City C,Area 08,Property,16
+2024-09-01,Sample City C,Area 08,Traffic,19
+2024-09-01,Sample City C,Area 08,Public Order,9
+2024-09-01,Sample City C,Area 08,Cyber,7
+2024-09-01,Sample City C,Area 08,Violence (aggregate),6
+2024-10-01,Sample City A,Area 01,Property,16
+2024-10-01,Sample City A,Area 01,Traffic,11
+2024-10-01,Sample City A,Area 01,Public Order,4
+2024-10-01,Sample City A,Area 01,Cyber,5
+2024-10-01,Sample City A,Area 01,Violence (aggregate),4
+2024-10-01,Sample City A,Area 02,Property,9
+2024-10-01,Sample City A,Area 02,Traffic,16
+2024-10-01,Sample City A,Area 02,Public Order,9
+2024-10-01,Sample City A,Area 02,Cyber,4
+2024-10-01,Sample City A,Area 02,Violence (aggregate),2
+2024-10-01,Sample City A,Area 03,Property,13
+2024-10-01,Sample City A,Area 03,Traffic,10
+2024-10-01,Sample City A,Area 03,Public Order,14
+2024-10-01,Sample City A,Area 03,Cyber,5
+2024-10-01,Sample City A,Area 03,Violence (aggregate),4
+2024-10-01,Sample City A,Area 04,Property,15
+2024-10-01,Sample City A,Area 04,Traffic,5
+2024-10-01,Sample City A,Area 04,Public Order,13
+2024-10-01,Sample City A,Area 04,Cyber,4
+2024-10-01,Sample City A,Area 04,Violence (aggregate),11
+2024-10-01,Sample City A,Area 05,Property,10
+2024-10-01,Sample City A,Area 05,Traffic,16
+2024-10-01,Sample City A,Area 05,Public Order,12
+2024-10-01,Sample City A,Area 05,Cyber,7
+2024-10-01,Sample City A,Area 05,Violence (aggregate),5
+2024-10-01,Sample City A,Area 06,Property,11
+2024-10-01,Sample City A,Area 06,Traffic,8
+2024-10-01,Sample City A,Area 06,Public Order,8
+2024-10-01,Sample City A,Area 06,Cyber,6
+2024-10-01,Sample City A,Area 06,Violence (aggregate),5
+2024-10-01,Sample City A,Area 07,Property,20
+2024-10-01,Sample City A,Area 07,Traffic,10
+2024-10-01,Sample City A,Area 07,Public Order,7
+2024-10-01,Sample City A,Area 07,Cyber,6
+2024-10-01,Sample City A,Area 07,Violence (aggregate),3
+2024-10-01,Sample City A,Area 08,Property,11
+2024-10-01,Sample City A,Area 08,Traffic,14
+2024-10-01,Sample City A,Area 08,Public Order,7
+2024-10-01,Sample City A,Area 08,Cyber,5
+2024-10-01,Sample City A,Area 08,Violence (aggregate),2
+2024-10-01,Sample City B,Area 01,Property,15
+2024-10-01,Sample City B,Area 01,Traffic,14
+2024-10-01,Sample City B,Area 01,Public Order,2
+2024-10-01,Sample City B,Area 01,Cyber,6
+2024-10-01,Sample City B,Area 01,Violence (aggregate),2
+2024-10-01,Sample City B,Area 02,Property,12
+2024-10-01,Sample City B,Area 02,Traffic,8
+2024-10-01,Sample City B,Area 02,Public Order,5
+2024-10-01,Sample City B,Area 02,Cyber,7
+2024-10-01,Sample City B,Area 02,Violence (aggregate),3
+2024-10-01,Sample City B,Area 03,Property,10
+2024-10-01,Sample City B,Area 03,Traffic,7
+2024-10-01,Sample City B,Area 03,Public Order,6
+2024-10-01,Sample City B,Area 03,Cyber,3
+2024-10-01,Sample City B,Area 03,Violence (aggregate),4
+2024-10-01,Sample City B,Area 04,Property,11
+2024-10-01,Sample City B,Area 04,Traffic,11
+2024-10-01,Sample City B,Area 04,Public Order,3
+2024-10-01,Sample City B,Area 04,Cyber,5
+2024-10-01,Sample City B,Area 04,Violence (aggregate),3
+2024-10-01,Sample City B,Area 05,Property,22
+2024-10-01,Sample City B,Area 05,Traffic,13
+2024-10-01,Sample City B,Area 05,Public Order,7
+2024-10-01,Sample City B,Area 05,Cyber,3
+2024-10-01,Sample City B,Area 05,Violence (aggregate),5
+2024-10-01,Sample City B,Area 06,Property,13
+2024-10-01,Sample City B,Area 06,Traffic,10
+2024-10-01,Sample City B,Area 06,Public Order,4
+2024-10-01,Sample City B,Area 06,Cyber,5
+2024-10-01,Sample City B,Area 06,Violence (aggregate),2
+2024-10-01,Sample City B,Area 07,Property,8
+2024-10-01,Sample City B,Area 07,Traffic,16
+2024-10-01,Sample City B,Area 07,Public Order,3
+2024-10-01,Sample City B,Area 07,Cyber,7
+2024-10-01,Sample City B,Area 07,Violence (aggregate),5
+2024-10-01,Sample City B,Area 08,Property,9
+2024-10-01,Sample City B,Area 08,Traffic,9
+2024-10-01,Sample City B,Area 08,Public Order,3
+2024-10-01,Sample City B,Area 08,Cyber,6
+2024-10-01,Sample City B,Area 08,Violence (aggregate),4
+2024-10-01,Sample City C,Area 01,Property,15
+2024-10-01,Sample City C,Area 01,Traffic,21
+2024-10-01,Sample City C,Area 01,Public Order,6
+2024-10-01,Sample City C,Area 01,Cyber,4
+2024-10-01,Sample City C,Area 01,Violence (aggregate),4
+2024-10-01,Sample City C,Area 02,Property,20
+2024-10-01,Sample City C,Area 02,Traffic,9
+2024-10-01,Sample City C,Area 02,Public Order,8
+2024-10-01,Sample City C,Area 02,Cyber,8
+2024-10-01,Sample City C,Area 02,Violence (aggregate),6
+2024-10-01,Sample City C,Area 03,Property,23
+2024-10-01,Sample City C,Area 03,Traffic,7
+2024-10-01,Sample City C,Area 03,Public Order,5
+2024-10-01,Sample City C,Area 03,Cyber,6
+2024-10-01,Sample City C,Area 03,Violence (aggregate),4
+2024-10-01,Sample City C,Area 04,Property,13
+2024-10-01,Sample City C,Area 04,Traffic,16
+2024-10-01,Sample City C,Area 04,Public Order,11
+2024-10-01,Sample City C,Area 04,Cyber,4
+2024-10-01,Sample City C,Area 04,Violence (aggregate),9
+2024-10-01,Sample City C,Area 05,Property,16
+2024-10-01,Sample City C,Area 05,Traffic,13
+2024-10-01,Sample City C,Area 05,Public Order,8
+2024-10-01,Sample City C,Area 05,Cyber,6
+2024-10-01,Sample City C,Area 05,Violence (aggregate),6
+2024-10-01,Sample City C,Area 06,Property,18
+2024-10-01,Sample City C,Area 06,Traffic,10
+2024-10-01,Sample City C,Area 06,Public Order,4
+2024-10-01,Sample City C,Area 06,Cyber,7
+2024-10-01,Sample City C,Area 06,Violence (aggregate),4
+2024-10-01,Sample City C,Area 07,Property,18
+2024-10-01,Sample City C,Area 07,Traffic,14
+2024-10-01,Sample City C,Area 07,Public Order,9
+2024-10-01,Sample City C,Area 07,Cyber,6
+2024-10-01,Sample City C,Area 07,Violence (aggregate),6
+2024-10-01,Sample City C,Area 08,Property,17
+2024-10-01,Sample City C,Area 08,Traffic,16
+2024-10-01,Sample City C,Area 08,Public Order,8
+2024-10-01,Sample City C,Area 08,Cyber,2
+2024-10-01,Sample City C,Area 08,Violence (aggregate),3
+2024-11-01,Sample City A,Area 01,Property,12
+2024-11-01,Sample City A,Area 01,Traffic,17
+2024-11-01,Sample City A,Area 01,Public Order,14
+2024-11-01,Sample City A,Area 01,Cyber,8
+2024-11-01,Sample City A,Area 01,Violence (aggregate),5
+2024-11-01,Sample City A,Area 02,Property,12
+2024-11-01,Sample City A,Area 02,Traffic,22
+2024-11-01,Sample City A,Area 02,Public Order,10
+2024-11-01,Sample City A,Area 02,Cyber,8
+2024-11-01,Sample City A,Area 02,Violence (aggregate),4
+2024-11-01,Sample City A,Area 03,Property,16
+2024-11-01,Sample City A,Area 03,Traffic,16
+2024-11-01,Sample City A,Area 03,Public Order,13
+2024-11-01,Sample City A,Area 03,Cyber,6
+2024-11-01,Sample City A,Area 03,Violence (aggregate),4
+2024-11-01,Sample City A,Area 04,Property,12
+2024-11-01,Sample City A,Area 04,Traffic,19
+2024-11-01,Sample City A,Area 04,Public Order,10
+2024-11-01,Sample City A,Area 04,Cyber,5
+2024-11-01,Sample City A,Area 04,Violence (aggregate),4
+2024-11-01,Sample City A,Area 05,Property,12
+2024-11-01,Sample City A,Area 05,Traffic,14
+2024-11-01,Sample City A,Area 05,Public Order,6
+2024-11-01,Sample City A,Area 05,Cyber,8
+2024-11-01,Sample City A,Area 05,Violence (aggregate),4
+2024-11-01,Sample City A,Area 06,Property,11
+2024-11-01,Sample City A,Area 06,Traffic,13
+2024-11-01,Sample City A,Area 06,Public Order,10
+2024-11-01,Sample City A,Area 06,Cyber,9
+2024-11-01,Sample City A,Area 06,Violence (aggregate),5
+2024-11-01,Sample City A,Area 07,Property,19
+2024-11-01,Sample City A,Area 07,Traffic,16
+2024-11-01,Sample City A,Area 07,Public Order,13
+2024-11-01,Sample City A,Area 07,Cyber,4
+2024-11-01,Sample City A,Area 07,Violence (aggregate),8
+2024-11-01,Sample City A,Area 08,Property,18
+2024-11-01,Sample City A,Area 08,Traffic,13
+2024-11-01,Sample City A,Area 08,Public Order,8
+2024-11-01,Sample City A,Area 08,Cyber,6
+2024-11-01,Sample City A,Area 08,Violence (aggregate),6
+2024-11-01,Sample City B,Area 01,Property,5
+2024-11-01,Sample City B,Area 01,Traffic,9
+2024-11-01,Sample City B,Area 01,Public Order,5
+2024-11-01,Sample City B,Area 01,Cyber,3
+2024-11-01,Sample City B,Area 01,Violence (aggregate),6
+2024-11-01,Sample City B,Area 02,Property,17
+2024-11-01,Sample City B,Area 02,Traffic,11
+2024-11-01,Sample City B,Area 02,Public Order,5
+2024-11-01,Sample City B,Area 02,Cyber,5
+2024-11-01,Sample City B,Area 02,Violence (aggregate),3
+2024-11-01,Sample City B,Area 03,Property,15
+2024-11-01,Sample City B,Area 03,Traffic,11
+2024-11-01,Sample City B,Area 03,Public Order,14
+2024-11-01,Sample City B,Area 03,Cyber,2
+2024-11-01,Sample City B,Area 03,Violence (aggregate),8
+2024-11-01,Sample City B,Area 04,Property,10
+2024-11-01,Sample City B,Area 04,Traffic,6
+2024-11-01,Sample City B,Area 04,Public Order,2
+2024-11-01,Sample City B,Area 04,Cyber,4
+2024-11-01,Sample City B,Area 04,Violence (aggregate),1
+2024-11-01,Sample City B,Area 05,Property,15
+2024-11-01,Sample City B,Area 05,Traffic,11
+2024-11-01,Sample City B,Area 05,Public Order,7
+2024-11-01,Sample City B,Area 05,Cyber,0
+2024-11-01,Sample City B,Area 05,Violence (aggregate),1
+2024-11-01,Sample City B,Area 06,Property,19
+2024-11-01,Sample City B,Area 06,Traffic,12
+2024-11-01,Sample City B,Area 06,Public Order,7
+2024-11-01,Sample City B,Area 06,Cyber,3
+2024-11-01,Sample City B,Area 06,Violence (aggregate),4
+2024-11-01,Sample City B,Area 07,Property,6
+2024-11-01,Sample City B,Area 07,Traffic,16
+2024-11-01,Sample City B,Area 07,Public Order,12
+2024-11-01,Sample City B,Area 07,Cyber,7
+2024-11-01,Sample City B,Area 07,Violence (aggregate),4
+2024-11-01,Sample City B,Area 08,Property,12
+2024-11-01,Sample City B,Area 08,Traffic,12
+2024-11-01,Sample City B,Area 08,Public Order,7
+2024-11-01,Sample City B,Area 08,Cyber,5
+2024-11-01,Sample City B,Area 08,Violence (aggregate),5
+2024-11-01,Sample City C,Area 01,Property,18
+2024-11-01,Sample City C,Area 01,Traffic,11
+2024-11-01,Sample City C,Area 01,Public Order,13
+2024-11-01,Sample City C,Area 01,Cyber,4
+2024-11-01,Sample City C,Area 01,Violence (aggregate),7
+2024-11-01,Sample City C,Area 02,Property,34
+2024-11-01,Sample City C,Area 02,Traffic,17
+2024-11-01,Sample City C,Area 02,Public Order,4
+2024-11-01,Sample City C,Area 02,Cyber,6
+2024-11-01,Sample City C,Area 02,Violence (aggregate),6
+2024-11-01,Sample City C,Area 03,Property,18
+2024-11-01,Sample City C,Area 03,Traffic,22
+2024-11-01,Sample City C,Area 03,Public Order,14
+2024-11-01,Sample City C,Area 03,Cyber,7
+2024-11-01,Sample City C,Area 03,Violence (aggregate),10
+2024-11-01,Sample City C,Area 04,Property,19
+2024-11-01,Sample City C,Area 04,Traffic,15
+2024-11-01,Sample City C,Area 04,Public Order,11
+2024-11-01,Sample City C,Area 04,Cyber,8
+2024-11-01,Sample City C,Area 04,Violence (aggregate),3
+2024-11-01,Sample City C,Area 05,Property,24
+2024-11-01,Sample City C,Area 05,Traffic,19
+2024-11-01,Sample City C,Area 05,Public Order,12
+2024-11-01,Sample City C,Area 05,Cyber,7
+2024-11-01,Sample City C,Area 05,Violence (aggregate),4
+2024-11-01,Sample City C,Area 06,Property,16
+2024-11-01,Sample City C,Area 06,Traffic,10
+2024-11-01,Sample City C,Area 06,Public Order,7
+2024-11-01,Sample City C,Area 06,Cyber,7
+2024-11-01,Sample City C,Area 06,Violence (aggregate),3
+2024-11-01,Sample City C,Area 07,Property,21
+2024-11-01,Sample City C,Area 07,Traffic,25
+2024-11-01,Sample City C,Area 07,Public Order,7
+2024-11-01,Sample City C,Area 07,Cyber,5
+2024-11-01,Sample City C,Area 07,Violence (aggregate),10
+2024-11-01,Sample City C,Area 08,Property,21
+2024-11-01,Sample City C,Area 08,Traffic,14
+2024-11-01,Sample City C,Area 08,Public Order,12
+2024-11-01,Sample City C,Area 08,Cyber,10
+2024-11-01,Sample City C,Area 08,Violence (aggregate),10
+2024-12-01,Sample City A,Area 01,Property,20
+2024-12-01,Sample City A,Area 01,Traffic,15
+2024-12-01,Sample City A,Area 01,Public Order,9
+2024-12-01,Sample City A,Area 01,Cyber,8
+2024-12-01,Sample City A,Area 01,Violence (aggregate),8
+2024-12-01,Sample City A,Area 02,Property,20
+2024-12-01,Sample City A,Area 02,Traffic,7
+2024-12-01,Sample City A,Area 02,Public Order,10
+2024-12-01,Sample City A,Area 02,Cyber,8
+2024-12-01,Sample City A,Area 02,Violence (aggregate),3
+2024-12-01,Sample City A,Area 03,Property,21
+2024-12-01,Sample City A,Area 03,Traffic,26
+2024-12-01,Sample City A,Area 03,Public Order,6
+2024-12-01,Sample City A,Area 03,Cyber,6
+2024-12-01,Sample City A,Area 03,Violence (aggregate),2
+2024-12-01,Sample City A,Area 04,Property,13
+2024-12-01,Sample City A,Area 04,Traffic,9
+2024-12-01,Sample City A,Area 04,Public Order,11
+2024-12-01,Sample City A,Area 04,Cyber,7
+2024-12-01,Sample City A,Area 04,Violence (aggregate),3
+2024-12-01,Sample City A,Area 05,Property,15
+2024-12-01,Sample City A,Area 05,Traffic,13
+2024-12-01,Sample City A,Area 05,Public Order,12
+2024-12-01,Sample City A,Area 05,Cyber,10
+2024-12-01,Sample City A,Area 05,Violence (aggregate),7
+2024-12-01,Sample City A,Area 06,Property,14
+2024-12-01,Sample City A,Area 06,Traffic,13
+2024-12-01,Sample City A,Area 06,Public Order,6
+2024-12-01,Sample City A,Area 06,Cyber,10
+2024-12-01,Sample City A,Area 06,Violence (aggregate),1
+2024-12-01,Sample City A,Area 07,Property,16
+2024-12-01,Sample City A,Area 07,Traffic,20
+2024-12-01,Sample City A,Area 07,Public Order,7
+2024-12-01,Sample City A,Area 07,Cyber,8
+2024-12-01,Sample City A,Area 07,Violence (aggregate),12
+2024-12-01,Sample City A,Area 08,Property,19
+2024-12-01,Sample City A,Area 08,Traffic,16
+2024-12-01,Sample City A,Area 08,Public Order,9
+2024-12-01,Sample City A,Area 08,Cyber,2
+2024-12-01,Sample City A,Area 08,Violence (aggregate),7
+2024-12-01,Sample City B,Area 01,Property,13
+2024-12-01,Sample City B,Area 01,Traffic,10
+2024-12-01,Sample City B,Area 01,Public Order,11
+2024-12-01,Sample City B,Area 01,Cyber,1
+2024-12-01,Sample City B,Area 01,Violence (aggregate),4
+2024-12-01,Sample City B,Area 02,Property,10
+2024-12-01,Sample City B,Area 02,Traffic,12
+2024-12-01,Sample City B,Area 02,Public Order,7
+2024-12-01,Sample City B,Area 02,Cyber,3
+2024-12-01,Sample City B,Area 02,Violence (aggregate),2
+2024-12-01,Sample City B,Area 03,Property,12
+2024-12-01,Sample City B,Area 03,Traffic,9
+2024-12-01,Sample City B,Area 03,Public Order,11
+2024-12-01,Sample City B,Area 03,Cyber,10
+2024-12-01,Sample City B,Area 03,Violence (aggregate),3
+2024-12-01,Sample City B,Area 04,Property,15
+2024-12-01,Sample City B,Area 04,Traffic,13
+2024-12-01,Sample City B,Area 04,Public Order,7
+2024-12-01,Sample City B,Area 04,Cyber,8
+2024-12-01,Sample City B,Area 04,Violence (aggregate),4
+2024-12-01,Sample City B,Area 05,Property,15
+2024-12-01,Sample City B,Area 05,Traffic,11
+2024-12-01,Sample City B,Area 05,Public Order,9
+2024-12-01,Sample City B,Area 05,Cyber,6
+2024-12-01,Sample City B,Area 05,Violence (aggregate),3
+2024-12-01,Sample City B,Area 06,Property,16
+2024-12-01,Sample City B,Area 06,Traffic,22
+2024-12-01,Sample City B,Area 06,Public Order,2
+2024-12-01,Sample City B,Area 06,Cyber,8
+2024-12-01,Sample City B,Area 06,Violence (aggregate),7
+2024-12-01,Sample City B,Area 07,Property,20
+2024-12-01,Sample City B,Area 07,Traffic,10
+2024-12-01,Sample City B,Area 07,Public Order,5
+2024-12-01,Sample City B,Area 07,Cyber,2
+2024-12-01,Sample City B,Area 07,Violence (aggregate),5
+2024-12-01,Sample City B,Area 08,Property,12
+2024-12-01,Sample City B,Area 08,Traffic,12
+2024-12-01,Sample City B,Area 08,Public Order,8
+2024-12-01,Sample City B,Area 08,Cyber,5
+2024-12-01,Sample City B,Area 08,Violence (aggregate),5
+2024-12-01,Sample City C,Area 01,Property,12
+2024-12-01,Sample City C,Area 01,Traffic,21
+2024-12-01,Sample City C,Area 01,Public Order,6
+2024-12-01,Sample City C,Area 01,Cyber,3
+2024-12-01,Sample City C,Area 01,Violence (aggregate),9
+2024-12-01,Sample City C,Area 02,Property,21
+2024-12-01,Sample City C,Area 02,Traffic,18
+2024-12-01,Sample City C,Area 02,Public Order,7
+2024-12-01,Sample City C,Area 02,Cyber,8
+2024-12-01,Sample City C,Area 02,Violence (aggregate),3
+2024-12-01,Sample City C,Area 03,Property,24
+2024-12-01,Sample City C,Area 03,Traffic,18
+2024-12-01,Sample City C,Area 03,Public Order,14
+2024-12-01,Sample City C,Area 03,Cyber,4
+2024-12-01,Sample City C,Area 03,Violence (aggregate),7
+2024-12-01,Sample City C,Area 04,Property,23
+2024-12-01,Sample City C,Area 04,Traffic,16
+2024-12-01,Sample City C,Area 04,Public Order,10
+2024-12-01,Sample City C,Area 04,Cyber,11
+2024-12-01,Sample City C,Area 04,Violence (aggregate),2
+2024-12-01,Sample City C,Area 05,Property,16
+2024-12-01,Sample City C,Area 05,Traffic,21
+2024-12-01,Sample City C,Area 05,Public Order,7
+2024-12-01,Sample City C,Area 05,Cyber,12
+2024-12-01,Sample City C,Area 05,Violence (aggregate),3
+2024-12-01,Sample City C,Area 06,Property,24
+2024-12-01,Sample City C,Area 06,Traffic,17
+2024-12-01,Sample City C,Area 06,Public Order,13
+2024-12-01,Sample City C,Area 06,Cyber,12
+2024-12-01,Sample City C,Area 06,Violence (aggregate),4
+2024-12-01,Sample City C,Area 07,Property,19
+2024-12-01,Sample City C,Area 07,Traffic,12
+2024-12-01,Sample City C,Area 07,Public Order,13
+2024-12-01,Sample City C,Area 07,Cyber,4
+2024-12-01,Sample City C,Area 07,Violence (aggregate),7
+2024-12-01,Sample City C,Area 08,Property,21
+2024-12-01,Sample City C,Area 08,Traffic,18
+2024-12-01,Sample City C,Area 08,Public Order,6
+2024-12-01,Sample City C,Area 08,Cyber,12
+2024-12-01,Sample City C,Area 08,Violence (aggregate),4
+2025-01-01,Sample City A,Area 01,Property,12
+2025-01-01,Sample City A,Area 01,Traffic,23
+2025-01-01,Sample City A,Area 01,Public Order,7
+2025-01-01,Sample City A,Area 01,Cyber,12
+2025-01-01,Sample City A,Area 01,Violence (aggregate),9
+2025-01-01,Sample City A,Area 02,Property,26
+2025-01-01,Sample City A,Area 02,Traffic,19
+2025-01-01,Sample City A,Area 02,Public Order,11
+2025-01-01,Sample City A,Area 02,Cyber,8
+2025-01-01,Sample City A,Area 02,Violence (aggregate),1
+2025-01-01,Sample City A,Area 03,Property,21
+2025-01-01,Sample City A,Area 03,Traffic,14
+2025-01-01,Sample City A,Area 03,Public Order,9
+2025-01-01,Sample City A,Area 03,Cyber,10
+2025-01-01,Sample City A,Area 03,Violence (aggregate),8
+2025-01-01,Sample City A,Area 04,Property,19
+2025-01-01,Sample City A,Area 04,Traffic,16
+2025-01-01,Sample City A,Area 04,Public Order,6
+2025-01-01,Sample City A,Area 04,Cyber,7
+2025-01-01,Sample City A,Area 04,Violence (aggregate),6
+2025-01-01,Sample City A,Area 05,Property,15
+2025-01-01,Sample City A,Area 05,Traffic,15
+2025-01-01,Sample City A,Area 05,Public Order,10
+2025-01-01,Sample City A,Area 05,Cyber,6
+2025-01-01,Sample City A,Area 05,Violence (aggregate),5
+2025-01-01,Sample City A,Area 06,Property,24
+2025-01-01,Sample City A,Area 06,Traffic,19
+2025-01-01,Sample City A,Area 06,Public Order,14
+2025-01-01,Sample City A,Area 06,Cyber,5
+2025-01-01,Sample City A,Area 06,Violence (aggregate),6
+2025-01-01,Sample City A,Area 07,Property,23
+2025-01-01,Sample City A,Area 07,Traffic,8
+2025-01-01,Sample City A,Area 07,Public Order,11
+2025-01-01,Sample City A,Area 07,Cyber,10
+2025-01-01,Sample City A,Area 07,Violence (aggregate),5
+2025-01-01,Sample City A,Area 08,Property,24
+2025-01-01,Sample City A,Area 08,Traffic,16
+2025-01-01,Sample City A,Area 08,Public Order,9
+2025-01-01,Sample City A,Area 08,Cyber,10
+2025-01-01,Sample City A,Area 08,Violence (aggregate),6
+2025-01-01,Sample City B,Area 01,Property,18
+2025-01-01,Sample City B,Area 01,Traffic,11
+2025-01-01,Sample City B,Area 01,Public Order,7
+2025-01-01,Sample City B,Area 01,Cyber,7
+2025-01-01,Sample City B,Area 01,Violence (aggregate),4
+2025-01-01,Sample City B,Area 02,Property,20
+2025-01-01,Sample City B,Area 02,Traffic,14
+2025-01-01,Sample City B,Area 02,Public Order,4
+2025-01-01,Sample City B,Area 02,Cyber,4
+2025-01-01,Sample City B,Area 02,Violence (aggregate),2
+2025-01-01,Sample City B,Area 03,Property,10
+2025-01-01,Sample City B,Area 03,Traffic,21
+2025-01-01,Sample City B,Area 03,Public Order,4
+2025-01-01,Sample City B,Area 03,Cyber,6
+2025-01-01,Sample City B,Area 03,Violence (aggregate),4
+2025-01-01,Sample City B,Area 04,Property,25
+2025-01-01,Sample City B,Area 04,Traffic,11
+2025-01-01,Sample City B,Area 04,Public Order,15
+2025-01-01,Sample City B,Area 04,Cyber,8
+2025-01-01,Sample City B,Area 04,Violence (aggregate),1
+2025-01-01,Sample City B,Area 05,Property,18
+2025-01-01,Sample City B,Area 05,Traffic,14
+2025-01-01,Sample City B,Area 05,Public Order,5
+2025-01-01,Sample City B,Area 05,Cyber,6
+2025-01-01,Sample City B,Area 05,Violence (aggregate),7
+2025-01-01,Sample City B,Area 06,Property,20
+2025-01-01,Sample City B,Area 06,Traffic,11
+2025-01-01,Sample City B,Area 06,Public Order,6
+2025-01-01,Sample City B,Area 06,Cyber,4
+2025-01-01,Sample City B,Area 06,Violence (aggregate),3
+2025-01-01,Sample City B,Area 07,Property,22
+2025-01-01,Sample City B,Area 07,Traffic,12
+2025-01-01,Sample City B,Area 07,Public Order,12
+2025-01-01,Sample City B,Area 07,Cyber,7
+2025-01-01,Sample City B,Area 07,Violence (aggregate),3
+2025-01-01,Sample City B,Area 08,Property,18
+2025-01-01,Sample City B,Area 08,Traffic,11
+2025-01-01,Sample City B,Area 08,Public Order,9
+2025-01-01,Sample City B,Area 08,Cyber,9
+2025-01-01,Sample City B,Area 08,Violence (aggregate),5
+2025-01-01,Sample City C,Area 01,Property,21
+2025-01-01,Sample City C,Area 01,Traffic,18
+2025-01-01,Sample City C,Area 01,Public Order,8
+2025-01-01,Sample City C,Area 01,Cyber,18
+2025-01-01,Sample City C,Area 01,Violence (aggregate),5
+2025-01-01,Sample City C,Area 02,Property,18
+2025-01-01,Sample City C,Area 02,Traffic,15
+2025-01-01,Sample City C,Area 02,Public Order,7
+2025-01-01,Sample City C,Area 02,Cyber,6
+2025-01-01,Sample City C,Area 02,Violence (aggregate),4
+2025-01-01,Sample City C,Area 03,Property,22
+2025-01-01,Sample City C,Area 03,Traffic,14
+2025-01-01,Sample City C,Area 03,Public Order,14
+2025-01-01,Sample City C,Area 03,Cyber,7
+2025-01-01,Sample City C,Area 03,Violence (aggregate),8
+2025-01-01,Sample City C,Area 04,Property,24
+2025-01-01,Sample City C,Area 04,Traffic,17
+2025-01-01,Sample City C,Area 04,Public Order,13
+2025-01-01,Sample City C,Area 04,Cyber,10
+2025-01-01,Sample City C,Area 04,Violence (aggregate),6
+2025-01-01,Sample City C,Area 05,Property,18
+2025-01-01,Sample City C,Area 05,Traffic,12
+2025-01-01,Sample City C,Area 05,Public Order,11
+2025-01-01,Sample City C,Area 05,Cyber,10
+2025-01-01,Sample City C,Area 05,Violence (aggregate),10
+2025-01-01,Sample City C,Area 06,Property,30
+2025-01-01,Sample City C,Area 06,Traffic,20
+2025-01-01,Sample City C,Area 06,Public Order,10
+2025-01-01,Sample City C,Area 06,Cyber,11
+2025-01-01,Sample City C,Area 06,Violence (aggregate),7
+2025-01-01,Sample City C,Area 07,Property,24
+2025-01-01,Sample City C,Area 07,Traffic,17
+2025-01-01,Sample City C,Area 07,Public Order,9
+2025-01-01,Sample City C,Area 07,Cyber,11
+2025-01-01,Sample City C,Area 07,Violence (aggregate),6
+2025-01-01,Sample City C,Area 08,Property,33
+2025-01-01,Sample City C,Area 08,Traffic,15
+2025-01-01,Sample City C,Area 08,Public Order,17
+2025-01-01,Sample City C,Area 08,Cyber,11
+2025-01-01,Sample City C,Area 08,Violence (aggregate),3
+2025-02-01,Sample City A,Area 01,Property,19
+2025-02-01,Sample City A,Area 01,Traffic,20
+2025-02-01,Sample City A,Area 01,Public Order,12
+2025-02-01,Sample City A,Area 01,Cyber,11
+2025-02-01,Sample City A,Area 01,Violence (aggregate),7
+2025-02-01,Sample City A,Area 02,Property,20
+2025-02-01,Sample City A,Area 02,Traffic,25
+2025-02-01,Sample City A,Area 02,Public Order,10
+2025-02-01,Sample City A,Area 02,Cyber,7
+2025-02-01,Sample City A,Area 02,Violence (aggregate),3
+2025-02-01,Sample City A,Area 03,Property,23
+2025-02-01,Sample City A,Area 03,Traffic,19
+2025-02-01,Sample City A,Area 03,Public Order,12
+2025-02-01,Sample City A,Area 03,Cyber,10
+2025-02-01,Sample City A,Area 03,Violence (aggregate),7
+2025-02-01,Sample City A,Area 04,Property,21
+2025-02-01,Sample City A,Area 04,Traffic,13
+2025-02-01,Sample City A,Area 04,Public Order,11
+2025-02-01,Sample City A,Area 04,Cyber,8
+2025-02-01,Sample City A,Area 04,Violence (aggregate),7
+2025-02-01,Sample City A,Area 05,Property,22
+2025-02-01,Sample City A,Area 05,Traffic,22
+2025-02-01,Sample City A,Area 05,Public Order,11
+2025-02-01,Sample City A,Area 05,Cyber,8
+2025-02-01,Sample City A,Area 05,Violence (aggregate),5
+2025-02-01,Sample City A,Area 06,Property,21
+2025-02-01,Sample City A,Area 06,Traffic,16
+2025-02-01,Sample City A,Area 06,Public Order,11
+2025-02-01,Sample City A,Area 06,Cyber,7
+2025-02-01,Sample City A,Area 06,Violence (aggregate),9
+2025-02-01,Sample City A,Area 07,Property,21
+2025-02-01,Sample City A,Area 07,Traffic,21
+2025-02-01,Sample City A,Area 07,Public Order,7
+2025-02-01,Sample City A,Area 07,Cyber,11
+2025-02-01,Sample City A,Area 07,Violence (aggregate),9
+2025-02-01,Sample City A,Area 08,Property,21
+2025-02-01,Sample City A,Area 08,Traffic,18
+2025-02-01,Sample City A,Area 08,Public Order,12
+2025-02-01,Sample City A,Area 08,Cyber,10
+2025-02-01,Sample City A,Area 08,Violence (aggregate),5
+2025-02-01,Sample City B,Area 01,Property,13
+2025-02-01,Sample City B,Area 01,Traffic,16
+2025-02-01,Sample City B,Area 01,Public Order,13
+2025-02-01,Sample City B,Area 01,Cyber,6
+2025-02-01,Sample City B,Area 01,Violence (aggregate),6
+2025-02-01,Sample City B,Area 02,Property,15
+2025-02-01,Sample City B,Area 02,Traffic,15
+2025-02-01,Sample City B,Area 02,Public Order,4
+2025-02-01,Sample City B,Area 02,Cyber,9
+2025-02-01,Sample City B,Area 02,Violence (aggregate),6
+2025-02-01,Sample City B,Area 03,Property,17
+2025-02-01,Sample City B,Area 03,Traffic,15
+2025-02-01,Sample City B,Area 03,Public Order,9
+2025-02-01,Sample City B,Area 03,Cyber,6
+2025-02-01,Sample City B,Area 03,Violence (aggregate),2
+2025-02-01,Sample City B,Area 04,Property,15
+2025-02-01,Sample City B,Area 04,Traffic,17
+2025-02-01,Sample City B,Area 04,Public Order,13
+2025-02-01,Sample City B,Area 04,Cyber,11
+2025-02-01,Sample City B,Area 04,Violence (aggregate),3
+2025-02-01,Sample City B,Area 05,Property,18
+2025-02-01,Sample City B,Area 05,Traffic,15
+2025-02-01,Sample City B,Area 05,Public Order,4
+2025-02-01,Sample City B,Area 05,Cyber,6
+2025-02-01,Sample City B,Area 05,Violence (aggregate),5
+2025-02-01,Sample City B,Area 06,Property,17
+2025-02-01,Sample City B,Area 06,Traffic,16
+2025-02-01,Sample City B,Area 06,Public Order,7
+2025-02-01,Sample City B,Area 06,Cyber,8
+2025-02-01,Sample City B,Area 06,Violence (aggregate),3
+2025-02-01,Sample City B,Area 07,Property,23
+2025-02-01,Sample City B,Area 07,Traffic,19
+2025-02-01,Sample City B,Area 07,Public Order,3
+2025-02-01,Sample City B,Area 07,Cyber,4
+2025-02-01,Sample City B,Area 07,Violence (aggregate),3
+2025-02-01,Sample City B,Area 08,Property,14
+2025-02-01,Sample City B,Area 08,Traffic,16
+2025-02-01,Sample City B,Area 08,Public Order,8
+2025-02-01,Sample City B,Area 08,Cyber,7
+2025-02-01,Sample City B,Area 08,Violence (aggregate),5
+2025-02-01,Sample City C,Area 01,Property,19
+2025-02-01,Sample City C,Area 01,Traffic,23
+2025-02-01,Sample City C,Area 01,Public Order,14
+2025-02-01,Sample City C,Area 01,Cyber,9
+2025-02-01,Sample City C,Area 01,Violence (aggregate),4
+2025-02-01,Sample City C,Area 02,Property,29
+2025-02-01,Sample City C,Area 02,Traffic,14
+2025-02-01,Sample City C,Area 02,Public Order,8
+2025-02-01,Sample City C,Area 02,Cyber,7
+2025-02-01,Sample City C,Area 02,Violence (aggregate),3
+2025-02-01,Sample City C,Area 03,Property,28
+2025-02-01,Sample City C,Area 03,Traffic,15
+2025-02-01,Sample City C,Area 03,Public Order,12
+2025-02-01,Sample City C,Area 03,Cyber,12
+2025-02-01,Sample City C,Area 03,Violence (aggregate),7
+2025-02-01,Sample City C,Area 04,Property,26
+2025-02-01,Sample City C,Area 04,Traffic,23
+2025-02-01,Sample City C,Area 04,Public Order,11
+2025-02-01,Sample City C,Area 04,Cyber,11
+2025-02-01,Sample City C,Area 04,Violence (aggregate),5
+2025-02-01,Sample City C,Area 05,Property,23
+2025-02-01,Sample City C,Area 05,Traffic,12
+2025-02-01,Sample City C,Area 05,Public Order,15
+2025-02-01,Sample City C,Area 05,Cyber,10
+2025-02-01,Sample City C,Area 05,Violence (aggregate),12
+2025-02-01,Sample City C,Area 06,Property,23
+2025-02-01,Sample City C,Area 06,Traffic,17
+2025-02-01,Sample City C,Area 06,Public Order,9
+2025-02-01,Sample City C,Area 06,Cyber,16
+2025-02-01,Sample City C,Area 06,Violence (aggregate),10
+2025-02-01,Sample City C,Area 07,Property,25
+2025-02-01,Sample City C,Area 07,Traffic,12
+2025-02-01,Sample City C,Area 07,Public Order,14
+2025-02-01,Sample City C,Area 07,Cyber,12
+2025-02-01,Sample City C,Area 07,Violence (aggregate),7
+2025-02-01,Sample City C,Area 08,Property,19
+2025-02-01,Sample City C,Area 08,Traffic,25
+2025-02-01,Sample City C,Area 08,Public Order,5
+2025-02-01,Sample City C,Area 08,Cyber,6
+2025-02-01,Sample City C,Area 08,Violence (aggregate),5
+2025-03-01,Sample City A,Area 01,Property,21
+2025-03-01,Sample City A,Area 01,Traffic,26
+2025-03-01,Sample City A,Area 01,Public Order,7
+2025-03-01,Sample City A,Area 01,Cyber,8
+2025-03-01,Sample City A,Area 01,Violence (aggregate),4
+2025-03-01,Sample City A,Area 02,Property,28
+2025-03-01,Sample City A,Area 02,Traffic,16
+2025-03-01,Sample City A,Area 02,Public Order,8
+2025-03-01,Sample City A,Area 02,Cyber,9
+2025-03-01,Sample City A,Area 02,Violence (aggregate),5
+2025-03-01,Sample City A,Area 03,Property,19
+2025-03-01,Sample City A,Area 03,Traffic,17
+2025-03-01,Sample City A,Area 03,Public Order,19
+2025-03-01,Sample City A,Area 03,Cyber,8
+2025-03-01,Sample City A,Area 03,Violence (aggregate),4
+2025-03-01,Sample City A,Area 04,Property,25
+2025-03-01,Sample City A,Area 04,Traffic,20
+2025-03-01,Sample City A,Area 04,Public Order,13
+2025-03-01,Sample City A,Area 04,Cyber,9
+2025-03-01,Sample City A,Area 04,Violence (aggregate),6
+2025-03-01,Sample City A,Area 05,Property,21
+2025-03-01,Sample City A,Area 05,Traffic,25
+2025-03-01,Sample City A,Area 05,Public Order,15
+2025-03-01,Sample City A,Area 05,Cyber,4
+2025-03-01,Sample City A,Area 05,Violence (aggregate),11
+2025-03-01,Sample City A,Area 06,Property,20
+2025-03-01,Sample City A,Area 06,Traffic,13
+2025-03-01,Sample City A,Area 06,Public Order,9
+2025-03-01,Sample City A,Area 06,Cyber,9
+2025-03-01,Sample City A,Area 06,Violence (aggregate),4
+2025-03-01,Sample City A,Area 07,Property,20
+2025-03-01,Sample City A,Area 07,Traffic,24
+2025-03-01,Sample City A,Area 07,Public Order,12
+2025-03-01,Sample City A,Area 07,Cyber,11
+2025-03-01,Sample City A,Area 07,Violence (aggregate),8
+2025-03-01,Sample City A,Area 08,Property,10
+2025-03-01,Sample City A,Area 08,Traffic,12
+2025-03-01,Sample City A,Area 08,Public Order,12
+2025-03-01,Sample City A,Area 08,Cyber,5
+2025-03-01,Sample City A,Area 08,Violence (aggregate),11
+2025-03-01,Sample City B,Area 01,Property,21
+2025-03-01,Sample City B,Area 01,Traffic,15
+2025-03-01,Sample City B,Area 01,Public Order,11
+2025-03-01,Sample City B,Area 01,Cyber,5
+2025-03-01,Sample City B,Area 01,Violence (aggregate),4
+2025-03-01,Sample City B,Area 02,Property,19
+2025-03-01,Sample City B,Area 02,Traffic,9
+2025-03-01,Sample City B,Area 02,Public Order,12
+2025-03-01,Sample City B,Area 02,Cyber,9
+2025-03-01,Sample City B,Area 02,Violence (aggregate),10
+2025-03-01,Sample City B,Area 03,Property,14
+2025-03-01,Sample City B,Area 03,Traffic,8
+2025-03-01,Sample City B,Area 03,Public Order,7
+2025-03-01,Sample City B,Area 03,Cyber,6
+2025-03-01,Sample City B,Area 03,Violence (aggregate),3
+2025-03-01,Sample City B,Area 04,Property,15
+2025-03-01,Sample City B,Area 04,Traffic,20
+2025-03-01,Sample City B,Area 04,Public Order,9
+2025-03-01,Sample City B,Area 04,Cyber,3
+2025-03-01,Sample City B,Area 04,Violence (aggregate),2
+2025-03-01,Sample City B,Area 05,Property,17
+2025-03-01,Sample City B,Area 05,Traffic,17
+2025-03-01,Sample City B,Area 05,Public Order,12
+2025-03-01,Sample City B,Area 05,Cyber,5
+2025-03-01,Sample City B,Area 05,Violence (aggregate),5
+2025-03-01,Sample City B,Area 06,Property,22
+2025-03-01,Sample City B,Area 06,Traffic,13
+2025-03-01,Sample City B,Area 06,Public Order,5
+2025-03-01,Sample City B,Area 06,Cyber,9
+2025-03-01,Sample City B,Area 06,Violence (aggregate),7
+2025-03-01,Sample City B,Area 07,Property,24
+2025-03-01,Sample City B,Area 07,Traffic,12
+2025-03-01,Sample City B,Area 07,Public Order,8
+2025-03-01,Sample City B,Area 07,Cyber,9
+2025-03-01,Sample City B,Area 07,Violence (aggregate),6
+2025-03-01,Sample City B,Area 08,Property,22
+2025-03-01,Sample City B,Area 08,Traffic,17
+2025-03-01,Sample City B,Area 08,Public Order,10
+2025-03-01,Sample City B,Area 08,Cyber,7
+2025-03-01,Sample City B,Area 08,Violence (aggregate),4
+2025-03-01,Sample City C,Area 01,Property,31
+2025-03-01,Sample City C,Area 01,Traffic,13
+2025-03-01,Sample City C,Area 01,Public Order,11
+2025-03-01,Sample City C,Area 01,Cyber,7
+2025-03-01,Sample City C,Area 01,Violence (aggregate),9
+2025-03-01,Sample City C,Area 02,Property,34
+2025-03-01,Sample City C,Area 02,Traffic,18
+2025-03-01,Sample City C,Area 02,Public Order,7
+2025-03-01,Sample City C,Area 02,Cyber,7
+2025-03-01,Sample City C,Area 02,Violence (aggregate),7
+2025-03-01,Sample City C,Area 03,Property,25
+2025-03-01,Sample City C,Area 03,Traffic,18
+2025-03-01,Sample City C,Area 03,Public Order,9
+2025-03-01,Sample City C,Area 03,Cyber,10
+2025-03-01,Sample City C,Area 03,Violence (aggregate),7
+2025-03-01,Sample City C,Area 04,Property,28
+2025-03-01,Sample City C,Area 04,Traffic,23
+2025-03-01,Sample City C,Area 04,Public Order,17
+2025-03-01,Sample City C,Area 04,Cyber,12
+2025-03-01,Sample City C,Area 04,Violence (aggregate),5
+2025-03-01,Sample City C,Area 05,Property,30
+2025-03-01,Sample City C,Area 05,Traffic,16
+2025-03-01,Sample City C,Area 05,Public Order,14
+2025-03-01,Sample City C,Area 05,Cyber,14
+2025-03-01,Sample City C,Area 05,Violence (aggregate),8
+2025-03-01,Sample City C,Area 06,Property,20
+2025-03-01,Sample City C,Area 06,Traffic,24
+2025-03-01,Sample City C,Area 06,Public Order,12
+2025-03-01,Sample City C,Area 06,Cyber,13
+2025-03-01,Sample City C,Area 06,Violence (aggregate),8
+2025-03-01,Sample City C,Area 07,Property,29
+2025-03-01,Sample City C,Area 07,Traffic,21
+2025-03-01,Sample City C,Area 07,Public Order,9
+2025-03-01,Sample City C,Area 07,Cyber,8
+2025-03-01,Sample City C,Area 07,Violence (aggregate),5
+2025-03-01,Sample City C,Area 08,Property,16
+2025-03-01,Sample City C,Area 08,Traffic,24
+2025-03-01,Sample City C,Area 08,Public Order,14
+2025-03-01,Sample City C,Area 08,Cyber,11
+2025-03-01,Sample City C,Area 08,Violence (aggregate),7
+2025-04-01,Sample City A,Area 01,Property,22
+2025-04-01,Sample City A,Area 01,Traffic,13
+2025-04-01,Sample City A,Area 01,Public Order,5
+2025-04-01,Sample City A,Area 01,Cyber,8
+2025-04-01,Sample City A,Area 01,Violence (aggregate),4
+2025-04-01,Sample City A,Area 02,Property,22
+2025-04-01,Sample City A,Area 02,Traffic,14
+2025-04-01,Sample City A,Area 02,Public Order,9
+2025-04-01,Sample City A,Area 02,Cyber,10
+2025-04-01,Sample City A,Area 02,Violence (aggregate),5
+2025-04-01,Sample City A,Area 03,Property,15
+2025-04-01,Sample City A,Area 03,Traffic,16
+2025-04-01,Sample City A,Area 03,Public Order,11
+2025-04-01,Sample City A,Area 03,Cyber,6
+2025-04-01,Sample City A,Area 03,Violence (aggregate),4
+2025-04-01,Sample City A,Area 04,Property,20
+2025-04-01,Sample City A,Area 04,Traffic,12
+2025-04-01,Sample City A,Area 04,Public Order,6
+2025-04-01,Sample City A,Area 04,Cyber,9
+2025-04-01,Sample City A,Area 04,Violence (aggregate),6
+2025-04-01,Sample City A,Area 05,Property,19
+2025-04-01,Sample City A,Area 05,Traffic,18
+2025-04-01,Sample City A,Area 05,Public Order,7
+2025-04-01,Sample City A,Area 05,Cyber,11
+2025-04-01,Sample City A,Area 05,Violence (aggregate),2
+2025-04-01,Sample City A,Area 06,Property,22
+2025-04-01,Sample City A,Area 06,Traffic,13
+2025-04-01,Sample City A,Area 06,Public Order,17
+2025-04-01,Sample City A,Area 06,Cyber,11
+2025-04-01,Sample City A,Area 06,Violence (aggregate),7
+2025-04-01,Sample City A,Area 07,Property,27
+2025-04-01,Sample City A,Area 07,Traffic,16
+2025-04-01,Sample City A,Area 07,Public Order,7
+2025-04-01,Sample City A,Area 07,Cyber,10
+2025-04-01,Sample City A,Area 07,Violence (aggregate),9
+2025-04-01,Sample City A,Area 08,Property,21
+2025-04-01,Sample City A,Area 08,Traffic,11
+2025-04-01,Sample City A,Area 08,Public Order,12
+2025-04-01,Sample City A,Area 08,Cyber,5
+2025-04-01,Sample City A,Area 08,Violence (aggregate),3
+2025-04-01,Sample City B,Area 01,Property,12
+2025-04-01,Sample City B,Area 01,Traffic,10
+2025-04-01,Sample City B,Area 01,Public Order,6
+2025-04-01,Sample City B,Area 01,Cyber,4
+2025-04-01,Sample City B,Area 01,Violence (aggregate),8
+2025-04-01,Sample City B,Area 02,Property,14
+2025-04-01,Sample City B,Area 02,Traffic,18
+2025-04-01,Sample City B,Area 02,Public Order,12
+2025-04-01,Sample City B,Area 02,Cyber,3
+2025-04-01,Sample City B,Area 02,Violence (aggregate),5
+2025-04-01,Sample City B,Area 03,Property,18
+2025-04-01,Sample City B,Area 03,Traffic,17
+2025-04-01,Sample City B,Area 03,Public Order,8
+2025-04-01,Sample City B,Area 03,Cyber,5
+2025-04-01,Sample City B,Area 03,Violence (aggregate),5
+2025-04-01,Sample City B,Area 04,Property,19
+2025-04-01,Sample City B,Area 04,Traffic,12
+2025-04-01,Sample City B,Area 04,Public Order,9
+2025-04-01,Sample City B,Area 04,Cyber,6
+2025-04-01,Sample City B,Area 04,Violence (aggregate),3
+2025-04-01,Sample City B,Area 05,Property,7
+2025-04-01,Sample City B,Area 05,Traffic,15
+2025-04-01,Sample City B,Area 05,Public Order,4
+2025-04-01,Sample City B,Area 05,Cyber,7
+2025-04-01,Sample City B,Area 05,Violence (aggregate),3
+2025-04-01,Sample City B,Area 06,Property,28
+2025-04-01,Sample City B,Area 06,Traffic,2
+2025-04-01,Sample City B,Area 06,Public Order,10
+2025-04-01,Sample City B,Area 06,Cyber,6
+2025-04-01,Sample City B,Area 06,Violence (aggregate),5
+2025-04-01,Sample City B,Area 07,Property,12
+2025-04-01,Sample City B,Area 07,Traffic,10
+2025-04-01,Sample City B,Area 07,Public Order,7
+2025-04-01,Sample City B,Area 07,Cyber,5
+2025-04-01,Sample City B,Area 07,Violence (aggregate),2
+2025-04-01,Sample City B,Area 08,Property,24
+2025-04-01,Sample City B,Area 08,Traffic,13
+2025-04-01,Sample City B,Area 08,Public Order,7
+2025-04-01,Sample City B,Area 08,Cyber,6
+2025-04-01,Sample City B,Area 08,Violence (aggregate),6
+2025-04-01,Sample City C,Area 01,Property,32
+2025-04-01,Sample City C,Area 01,Traffic,20
+2025-04-01,Sample City C,Area 01,Public Order,17
+2025-04-01,Sample City C,Area 01,Cyber,15
+2025-04-01,Sample City C,Area 01,Violence (aggregate),7
+2025-04-01,Sample City C,Area 02,Property,31
+2025-04-01,Sample City C,Area 02,Traffic,20
+2025-04-01,Sample City C,Area 02,Public Order,3
+2025-04-01,Sample City C,Area 02,Cyber,8
+2025-04-01,Sample City C,Area 02,Violence (aggregate),9
+2025-04-01,Sample City C,Area 03,Property,21
+2025-04-01,Sample City C,Area 03,Traffic,25
+2025-04-01,Sample City C,Area 03,Public Order,13
+2025-04-01,Sample City C,Area 03,Cyber,7
+2025-04-01,Sample City C,Area 03,Violence (aggregate),6
+2025-04-01,Sample City C,Area 04,Property,26
+2025-04-01,Sample City C,Area 04,Traffic,20
+2025-04-01,Sample City C,Area 04,Public Order,10
+2025-04-01,Sample City C,Area 04,Cyber,6
+2025-04-01,Sample City C,Area 04,Violence (aggregate),10
+2025-04-01,Sample City C,Area 05,Property,18
+2025-04-01,Sample City C,Area 05,Traffic,19
+2025-04-01,Sample City C,Area 05,Public Order,8
+2025-04-01,Sample City C,Area 05,Cyber,6
+2025-04-01,Sample City C,Area 05,Violence (aggregate),6
+2025-04-01,Sample City C,Area 06,Property,16
+2025-04-01,Sample City C,Area 06,Traffic,24
+2025-04-01,Sample City C,Area 06,Public Order,14
+2025-04-01,Sample City C,Area 06,Cyber,11
+2025-04-01,Sample City C,Area 06,Violence (aggregate),7
+2025-04-01,Sample City C,Area 07,Property,24
+2025-04-01,Sample City C,Area 07,Traffic,22
+2025-04-01,Sample City C,Area 07,Public Order,12
+2025-04-01,Sample City C,Area 07,Cyber,4
+2025-04-01,Sample City C,Area 07,Violence (aggregate),4
+2025-04-01,Sample City C,Area 08,Property,22
+2025-04-01,Sample City C,Area 08,Traffic,20
+2025-04-01,Sample City C,Area 08,Public Order,6
+2025-04-01,Sample City C,Area 08,Cyber,11
+2025-04-01,Sample City C,Area 08,Violence (aggregate),7
+2025-05-01,Sample City A,Area 01,Property,24
+2025-05-01,Sample City A,Area 01,Traffic,21
+2025-05-01,Sample City A,Area 01,Public Order,9
+2025-05-01,Sample City A,Area 01,Cyber,12
+2025-05-01,Sample City A,Area 01,Violence (aggregate),2
+2025-05-01,Sample City A,Area 02,Property,19
+2025-05-01,Sample City A,Area 02,Traffic,17
+2025-05-01,Sample City A,Area 02,Public Order,5
+2025-05-01,Sample City A,Area 02,Cyber,3
+2025-05-01,Sample City A,Area 02,Violence (aggregate),6
+2025-05-01,Sample City A,Area 03,Property,23
+2025-05-01,Sample City A,Area 03,Traffic,15
+2025-05-01,Sample City A,Area 03,Public Order,6
+2025-05-01,Sample City A,Area 03,Cyber,5
+2025-05-01,Sample City A,Area 03,Violence (aggregate),6
+2025-05-01,Sample City A,Area 04,Property,14
+2025-05-01,Sample City A,Area 04,Traffic,15
+2025-05-01,Sample City A,Area 04,Public Order,11
+2025-05-01,Sample City A,Area 04,Cyber,7
+2025-05-01,Sample City A,Area 04,Violence (aggregate),1
+2025-05-01,Sample City A,Area 05,Property,21
+2025-05-01,Sample City A,Area 05,Traffic,13
+2025-05-01,Sample City A,Area 05,Public Order,4
+2025-05-01,Sample City A,Area 05,Cyber,12
+2025-05-01,Sample City A,Area 05,Violence (aggregate),2
+2025-05-01,Sample City A,Area 06,Property,18
+2025-05-01,Sample City A,Area 06,Traffic,17
+2025-05-01,Sample City A,Area 06,Public Order,2
+2025-05-01,Sample City A,Area 06,Cyber,9
+2025-05-01,Sample City A,Area 06,Violence (aggregate),4
+2025-05-01,Sample City A,Area 07,Property,16
+2025-05-01,Sample City A,Area 07,Traffic,13
+2025-05-01,Sample City A,Area 07,Public Order,4
+2025-05-01,Sample City A,Area 07,Cyber,5
+2025-05-01,Sample City A,Area 07,Violence (aggregate),7
+2025-05-01,Sample City A,Area 08,Property,26
+2025-05-01,Sample City A,Area 08,Traffic,15
+2025-05-01,Sample City A,Area 08,Public Order,9
+2025-05-01,Sample City A,Area 08,Cyber,8
+2025-05-01,Sample City A,Area 08,Violence (aggregate),9
+2025-05-01,Sample City B,Area 01,Property,10
+2025-05-01,Sample City B,Area 01,Traffic,11
+2025-05-01,Sample City B,Area 01,Public Order,12
+2025-05-01,Sample City B,Area 01,Cyber,3
+2025-05-01,Sample City B,Area 01,Violence (aggregate),9
+2025-05-01,Sample City B,Area 02,Property,12
+2025-05-01,Sample City B,Area 02,Traffic,10
+2025-05-01,Sample City B,Area 02,Public Order,7
+2025-05-01,Sample City B,Area 02,Cyber,8
+2025-05-01,Sample City B,Area 02,Violence (aggregate),7
+2025-05-01,Sample City B,Area 03,Property,16
+2025-05-01,Sample City B,Area 03,Traffic,16
+2025-05-01,Sample City B,Area 03,Public Order,10
+2025-05-01,Sample City B,Area 03,Cyber,5
+2025-05-01,Sample City B,Area 03,Violence (aggregate),4
+2025-05-01,Sample City B,Area 04,Property,13
+2025-05-01,Sample City B,Area 04,Traffic,14
+2025-05-01,Sample City B,Area 04,Public Order,11
+2025-05-01,Sample City B,Area 04,Cyber,6
+2025-05-01,Sample City B,Area 04,Violence (aggregate),3
+2025-05-01,Sample City B,Area 05,Property,19
+2025-05-01,Sample City B,Area 05,Traffic,15
+2025-05-01,Sample City B,Area 05,Public Order,4
+2025-05-01,Sample City B,Area 05,Cyber,3
+2025-05-01,Sample City B,Area 05,Violence (aggregate),3
+2025-05-01,Sample City B,Area 06,Property,13
+2025-05-01,Sample City B,Area 06,Traffic,13
+2025-05-01,Sample City B,Area 06,Public Order,5
+2025-05-01,Sample City B,Area 06,Cyber,8
+2025-05-01,Sample City B,Area 06,Violence (aggregate),3
+2025-05-01,Sample City B,Area 07,Property,20
+2025-05-01,Sample City B,Area 07,Traffic,5
+2025-05-01,Sample City B,Area 07,Public Order,11
+2025-05-01,Sample City B,Area 07,Cyber,4
+2025-05-01,Sample City B,Area 07,Violence (aggregate),3
+2025-05-01,Sample City B,Area 08,Property,17
+2025-05-01,Sample City B,Area 08,Traffic,17
+2025-05-01,Sample City B,Area 08,Public Order,6
+2025-05-01,Sample City B,Area 08,Cyber,5
+2025-05-01,Sample City B,Area 08,Violence (aggregate),8
+2025-05-01,Sample City C,Area 01,Property,25
+2025-05-01,Sample City C,Area 01,Traffic,23
+2025-05-01,Sample City C,Area 01,Public Order,4
+2025-05-01,Sample City C,Area 01,Cyber,7
+2025-05-01,Sample City C,Area 01,Violence (aggregate),5
+2025-05-01,Sample City C,Area 02,Property,25
+2025-05-01,Sample City C,Area 02,Traffic,22
+2025-05-01,Sample City C,Area 02,Public Order,11
+2025-05-01,Sample City C,Area 02,Cyber,9
+2025-05-01,Sample City C,Area 02,Violence (aggregate),9
+2025-05-01,Sample City C,Area 03,Property,28
+2025-05-01,Sample City C,Area 03,Traffic,17
+2025-05-01,Sample City C,Area 03,Public Order,17
+2025-05-01,Sample City C,Area 03,Cyber,9
+2025-05-01,Sample City C,Area 03,Violence (aggregate),11
+2025-05-01,Sample City C,Area 04,Property,15
+2025-05-01,Sample City C,Area 04,Traffic,18
+2025-05-01,Sample City C,Area 04,Public Order,11
+2025-05-01,Sample City C,Area 04,Cyber,11
+2025-05-01,Sample City C,Area 04,Violence (aggregate),8
+2025-05-01,Sample City C,Area 05,Property,21
+2025-05-01,Sample City C,Area 05,Traffic,28
+2025-05-01,Sample City C,Area 05,Public Order,8
+2025-05-01,Sample City C,Area 05,Cyber,14
+2025-05-01,Sample City C,Area 05,Violence (aggregate),4
+2025-05-01,Sample City C,Area 06,Property,24
+2025-05-01,Sample City C,Area 06,Traffic,19
+2025-05-01,Sample City C,Area 06,Public Order,13
+2025-05-01,Sample City C,Area 06,Cyber,11
+2025-05-01,Sample City C,Area 06,Violence (aggregate),6
+2025-05-01,Sample City C,Area 07,Property,27
+2025-05-01,Sample City C,Area 07,Traffic,20
+2025-05-01,Sample City C,Area 07,Public Order,6
+2025-05-01,Sample City C,Area 07,Cyber,14
+2025-05-01,Sample City C,Area 07,Violence (aggregate),8
+2025-05-01,Sample City C,Area 08,Property,16
+2025-05-01,Sample City C,Area 08,Traffic,20
+2025-05-01,Sample City C,Area 08,Public Order,10
+2025-05-01,Sample City C,Area 08,Cyber,12
+2025-05-01,Sample City C,Area 08,Violence (aggregate),4
+2025-06-01,Sample City A,Area 01,Property,15
+2025-06-01,Sample City A,Area 01,Traffic,16
+2025-06-01,Sample City A,Area 01,Public Order,10
+2025-06-01,Sample City A,Area 01,Cyber,9
+2025-06-01,Sample City A,Area 01,Violence (aggregate),4
+2025-06-01,Sample City A,Area 02,Property,17
+2025-06-01,Sample City A,Area 02,Traffic,15
+2025-06-01,Sample City A,Area 02,Public Order,11
+2025-06-01,Sample City A,Area 02,Cyber,8
+2025-06-01,Sample City A,Area 02,Violence (aggregate),7
+2025-06-01,Sample City A,Area 03,Property,26
+2025-06-01,Sample City A,Area 03,Traffic,10
+2025-06-01,Sample City A,Area 03,Public Order,7
+2025-06-01,Sample City A,Area 03,Cyber,8
+2025-06-01,Sample City A,Area 03,Violence (aggregate),2
+2025-06-01,Sample City A,Area 04,Property,21
+2025-06-01,Sample City A,Area 04,Traffic,12
+2025-06-01,Sample City A,Area 04,Public Order,10
+2025-06-01,Sample City A,Area 04,Cyber,4
+2025-06-01,Sample City A,Area 04,Violence (aggregate),6
+2025-06-01,Sample City A,Area 05,Property,22
+2025-06-01,Sample City A,Area 05,Traffic,21
+2025-06-01,Sample City A,Area 05,Public Order,12
+2025-06-01,Sample City A,Area 05,Cyber,6
+2025-06-01,Sample City A,Area 05,Violence (aggregate),4
+2025-06-01,Sample City A,Area 06,Property,22
+2025-06-01,Sample City A,Area 06,Traffic,12
+2025-06-01,Sample City A,Area 06,Public Order,11
+2025-06-01,Sample City A,Area 06,Cyber,8
+2025-06-01,Sample City A,Area 06,Violence (aggregate),2
+2025-06-01,Sample City A,Area 07,Property,17
+2025-06-01,Sample City A,Area 07,Traffic,12
+2025-06-01,Sample City A,Area 07,Public Order,13
+2025-06-01,Sample City A,Area 07,Cyber,9
+2025-06-01,Sample City A,Area 07,Violence (aggregate),5
+2025-06-01,Sample City A,Area 08,Property,22
+2025-06-01,Sample City A,Area 08,Traffic,15
+2025-06-01,Sample City A,Area 08,Public Order,17
+2025-06-01,Sample City A,Area 08,Cyber,12
+2025-06-01,Sample City A,Area 08,Violence (aggregate),5
+2025-06-01,Sample City B,Area 01,Property,12
+2025-06-01,Sample City B,Area 01,Traffic,9
+2025-06-01,Sample City B,Area 01,Public Order,14
+2025-06-01,Sample City B,Area 01,Cyber,11
+2025-06-01,Sample City B,Area 01,Violence (aggregate),4
+2025-06-01,Sample City B,Area 02,Property,17
+2025-06-01,Sample City B,Area 02,Traffic,15
+2025-06-01,Sample City B,Area 02,Public Order,6
+2025-06-01,Sample City B,Area 02,Cyber,11
+2025-06-01,Sample City B,Area 02,Violence (aggregate),6
+2025-06-01,Sample City B,Area 03,Property,13
+2025-06-01,Sample City B,Area 03,Traffic,11
+2025-06-01,Sample City B,Area 03,Public Order,6
+2025-06-01,Sample City B,Area 03,Cyber,5
+2025-06-01,Sample City B,Area 03,Violence (aggregate),3
+2025-06-01,Sample City B,Area 04,Property,19
+2025-06-01,Sample City B,Area 04,Traffic,20
+2025-06-01,Sample City B,Area 04,Public Order,6
+2025-06-01,Sample City B,Area 04,Cyber,10
+2025-06-01,Sample City B,Area 04,Violence (aggregate),2
+2025-06-01,Sample City B,Area 05,Property,16
+2025-06-01,Sample City B,Area 05,Traffic,11
+2025-06-01,Sample City B,Area 05,Public Order,8
+2025-06-01,Sample City B,Area 05,Cyber,5
+2025-06-01,Sample City B,Area 05,Violence (aggregate),3
+2025-06-01,Sample City B,Area 06,Property,20
+2025-06-01,Sample City B,Area 06,Traffic,14
+2025-06-01,Sample City B,Area 06,Public Order,6
+2025-06-01,Sample City B,Area 06,Cyber,8
+2025-06-01,Sample City B,Area 06,Violence (aggregate),3
+2025-06-01,Sample City B,Area 07,Property,10
+2025-06-01,Sample City B,Area 07,Traffic,7
+2025-06-01,Sample City B,Area 07,Public Order,4
+2025-06-01,Sample City B,Area 07,Cyber,5
+2025-06-01,Sample City B,Area 07,Violence (aggregate),3
+2025-06-01,Sample City B,Area 08,Property,21
+2025-06-01,Sample City B,Area 08,Traffic,13
+2025-06-01,Sample City B,Area 08,Public Order,13
+2025-06-01,Sample City B,Area 08,Cyber,3
+2025-06-01,Sample City B,Area 08,Violence (aggregate),4
+2025-06-01,Sample City C,Area 01,Property,19
+2025-06-01,Sample City C,Area 01,Traffic,19
+2025-06-01,Sample City C,Area 01,Public Order,12
+2025-06-01,Sample City C,Area 01,Cyber,3
+2025-06-01,Sample City C,Area 01,Violence (aggregate),4
+2025-06-01,Sample City C,Area 02,Property,15
+2025-06-01,Sample City C,Area 02,Traffic,19
+2025-06-01,Sample City C,Area 02,Public Order,6
+2025-06-01,Sample City C,Area 02,Cyber,4
+2025-06-01,Sample City C,Area 02,Violence (aggregate),6
+2025-06-01,Sample City C,Area 03,Property,20
+2025-06-01,Sample City C,Area 03,Traffic,14
+2025-06-01,Sample City C,Area 03,Public Order,13
+2025-06-01,Sample City C,Area 03,Cyber,8
+2025-06-01,Sample City C,Area 03,Violence (aggregate),4
+2025-06-01,Sample City C,Area 04,Property,23
+2025-06-01,Sample City C,Area 04,Traffic,17
+2025-06-01,Sample City C,Area 04,Public Order,10
+2025-06-01,Sample City C,Area 04,Cyber,6
+2025-06-01,Sample City C,Area 04,Violence (aggregate),6
+2025-06-01,Sample City C,Area 05,Property,18
+2025-06-01,Sample City C,Area 05,Traffic,12
+2025-06-01,Sample City C,Area 05,Public Order,12
+2025-06-01,Sample City C,Area 05,Cyber,5
+2025-06-01,Sample City C,Area 05,Violence (aggregate),3
+2025-06-01,Sample City C,Area 06,Property,18
+2025-06-01,Sample City C,Area 06,Traffic,18
+2025-06-01,Sample City C,Area 06,Public Order,5
+2025-06-01,Sample City C,Area 06,Cyber,10
+2025-06-01,Sample City C,Area 06,Violence (aggregate),12
+2025-06-01,Sample City C,Area 07,Property,17
+2025-06-01,Sample City C,Area 07,Traffic,18
+2025-06-01,Sample City C,Area 07,Public Order,7
+2025-06-01,Sample City C,Area 07,Cyber,4
+2025-06-01,Sample City C,Area 07,Violence (aggregate),5
+2025-06-01,Sample City C,Area 08,Property,23
+2025-06-01,Sample City C,Area 08,Traffic,16
+2025-06-01,Sample City C,Area 08,Public Order,5
+2025-06-01,Sample City C,Area 08,Cyber,7
+2025-06-01,Sample City C,Area 08,Violence (aggregate),6
+2025-07-01,Sample City A,Area 01,Property,15
+2025-07-01,Sample City A,Area 01,Traffic,9
+2025-07-01,Sample City A,Area 01,Public Order,8
+2025-07-01,Sample City A,Area 01,Cyber,8
+2025-07-01,Sample City A,Area 01,Violence (aggregate),2
+2025-07-01,Sample City A,Area 02,Property,22
+2025-07-01,Sample City A,Area 02,Traffic,15
+2025-07-01,Sample City A,Area 02,Public Order,7
+2025-07-01,Sample City A,Area 02,Cyber,7
+2025-07-01,Sample City A,Area 02,Violence (aggregate),6
+2025-07-01,Sample City A,Area 03,Property,12
+2025-07-01,Sample City A,Area 03,Traffic,13
+2025-07-01,Sample City A,Area 03,Public Order,6
+2025-07-01,Sample City A,Area 03,Cyber,9
+2025-07-01,Sample City A,Area 03,Violence (aggregate),3
+2025-07-01,Sample City A,Area 04,Property,11
+2025-07-01,Sample City A,Area 04,Traffic,14
+2025-07-01,Sample City A,Area 04,Public Order,7
+2025-07-01,Sample City A,Area 04,Cyber,3
+2025-07-01,Sample City A,Area 04,Violence (aggregate),5
+2025-07-01,Sample City A,Area 05,Property,20
+2025-07-01,Sample City A,Area 05,Traffic,10
+2025-07-01,Sample City A,Area 05,Public Order,5
+2025-07-01,Sample City A,Area 05,Cyber,8
+2025-07-01,Sample City A,Area 05,Violence (aggregate),1
+2025-07-01,Sample City A,Area 06,Property,21
+2025-07-01,Sample City A,Area 06,Traffic,18
+2025-07-01,Sample City A,Area 06,Public Order,9
+2025-07-01,Sample City A,Area 06,Cyber,1
+2025-07-01,Sample City A,Area 06,Violence (aggregate),3
+2025-07-01,Sample City A,Area 07,Property,15
+2025-07-01,Sample City A,Area 07,Traffic,14
+2025-07-01,Sample City A,Area 07,Public Order,5
+2025-07-01,Sample City A,Area 07,Cyber,5
+2025-07-01,Sample City A,Area 07,Violence (aggregate),5
+2025-07-01,Sample City A,Area 08,Property,20
+2025-07-01,Sample City A,Area 08,Traffic,16
+2025-07-01,Sample City A,Area 08,Public Order,5
+2025-07-01,Sample City A,Area 08,Cyber,6
+2025-07-01,Sample City A,Area 08,Violence (aggregate),6
+2025-07-01,Sample City B,Area 01,Property,15
+2025-07-01,Sample City B,Area 01,Traffic,15
+2025-07-01,Sample City B,Area 01,Public Order,8
+2025-07-01,Sample City B,Area 01,Cyber,3
+2025-07-01,Sample City B,Area 01,Violence (aggregate),6
+2025-07-01,Sample City B,Area 02,Property,6
+2025-07-01,Sample City B,Area 02,Traffic,8
+2025-07-01,Sample City B,Area 02,Public Order,9
+2025-07-01,Sample City B,Area 02,Cyber,5
+2025-07-01,Sample City B,Area 02,Violence (aggregate),4
+2025-07-01,Sample City B,Area 03,Property,17
+2025-07-01,Sample City B,Area 03,Traffic,7
+2025-07-01,Sample City B,Area 03,Public Order,3
+2025-07-01,Sample City B,Area 03,Cyber,5
+2025-07-01,Sample City B,Area 03,Violence (aggregate),2
+2025-07-01,Sample City B,Area 04,Property,10
+2025-07-01,Sample City B,Area 04,Traffic,9
+2025-07-01,Sample City B,Area 04,Public Order,9
+2025-07-01,Sample City B,Area 04,Cyber,8
+2025-07-01,Sample City B,Area 04,Violence (aggregate),4
+2025-07-01,Sample City B,Area 05,Property,11
+2025-07-01,Sample City B,Area 05,Traffic,15
+2025-07-01,Sample City B,Area 05,Public Order,7
+2025-07-01,Sample City B,Area 05,Cyber,9
+2025-07-01,Sample City B,Area 05,Violence (aggregate),5
+2025-07-01,Sample City B,Area 06,Property,10
+2025-07-01,Sample City B,Area 06,Traffic,18
+2025-07-01,Sample City B,Area 06,Public Order,9
+2025-07-01,Sample City B,Area 06,Cyber,4
+2025-07-01,Sample City B,Area 06,Violence (aggregate),6
+2025-07-01,Sample City B,Area 07,Property,16
+2025-07-01,Sample City B,Area 07,Traffic,11
+2025-07-01,Sample City B,Area 07,Public Order,6
+2025-07-01,Sample City B,Area 07,Cyber,5
+2025-07-01,Sample City B,Area 07,Violence (aggregate),4
+2025-07-01,Sample City B,Area 08,Property,11
+2025-07-01,Sample City B,Area 08,Traffic,4
+2025-07-01,Sample City B,Area 08,Public Order,11
+2025-07-01,Sample City B,Area 08,Cyber,7
+2025-07-01,Sample City B,Area 08,Violence (aggregate),4
+2025-07-01,Sample City C,Area 01,Property,20
+2025-07-01,Sample City C,Area 01,Traffic,18
+2025-07-01,Sample City C,Area 01,Public Order,9
+2025-07-01,Sample City C,Area 01,Cyber,4
+2025-07-01,Sample City C,Area 01,Violence (aggregate),4
+2025-07-01,Sample City C,Area 02,Property,17
+2025-07-01,Sample City C,Area 02,Traffic,17
+2025-07-01,Sample City C,Area 02,Public Order,7
+2025-07-01,Sample City C,Area 02,Cyber,7
+2025-07-01,Sample City C,Area 02,Violence (aggregate),8
+2025-07-01,Sample City C,Area 03,Property,18
+2025-07-01,Sample City C,Area 03,Traffic,18
+2025-07-01,Sample City C,Area 03,Public Order,9
+2025-07-01,Sample City C,Area 03,Cyber,3
+2025-07-01,Sample City C,Area 03,Violence (aggregate),7
+2025-07-01,Sample City C,Area 04,Property,24
+2025-07-01,Sample City C,Area 04,Traffic,16
+2025-07-01,Sample City C,Area 04,Public Order,6
+2025-07-01,Sample City C,Area 04,Cyber,11
+2025-07-01,Sample City C,Area 04,Violence (aggregate),5
+2025-07-01,Sample City C,Area 05,Property,21
+2025-07-01,Sample City C,Area 05,Traffic,16
+2025-07-01,Sample City C,Area 05,Public Order,8
+2025-07-01,Sample City C,Area 05,Cyber,4
+2025-07-01,Sample City C,Area 05,Violence (aggregate),4
+2025-07-01,Sample City C,Area 06,Property,14
+2025-07-01,Sample City C,Area 06,Traffic,13
+2025-07-01,Sample City C,Area 06,Public Order,14
+2025-07-01,Sample City C,Area 06,Cyber,15
+2025-07-01,Sample City C,Area 06,Violence (aggregate),10
+2025-07-01,Sample City C,Area 07,Property,18
+2025-07-01,Sample City C,Area 07,Traffic,12
+2025-07-01,Sample City C,Area 07,Public Order,12
+2025-07-01,Sample City C,Area 07,Cyber,6
+2025-07-01,Sample City C,Area 07,Violence (aggregate),4
+2025-07-01,Sample City C,Area 08,Property,23
+2025-07-01,Sample City C,Area 08,Traffic,24
+2025-07-01,Sample City C,Area 08,Public Order,7
+2025-07-01,Sample City C,Area 08,Cyber,4
+2025-07-01,Sample City C,Area 08,Violence (aggregate),7
+2025-08-01,Sample City A,Area 01,Property,19
+2025-08-01,Sample City A,Area 01,Traffic,12
+2025-08-01,Sample City A,Area 01,Public Order,6
+2025-08-01,Sample City A,Area 01,Cyber,7
+2025-08-01,Sample City A,Area 01,Violence (aggregate),4
+2025-08-01,Sample City A,Area 02,Property,12
+2025-08-01,Sample City A,Area 02,Traffic,12
+2025-08-01,Sample City A,Area 02,Public Order,7
+2025-08-01,Sample City A,Area 02,Cyber,8
+2025-08-01,Sample City A,Area 02,Violence (aggregate),3
+2025-08-01,Sample City A,Area 03,Property,10
+2025-08-01,Sample City A,Area 03,Traffic,14
+2025-08-01,Sample City A,Area 03,Public Order,8
+2025-08-01,Sample City A,Area 03,Cyber,8
+2025-08-01,Sample City A,Area 03,Violence (aggregate),2
+2025-08-01,Sample City A,Area 04,Property,17
+2025-08-01,Sample City A,Area 04,Traffic,8
+2025-08-01,Sample City A,Area 04,Public Order,7
+2025-08-01,Sample City A,Area 04,Cyber,7
+2025-08-01,Sample City A,Area 04,Violence (aggregate),4
+2025-08-01,Sample City A,Area 05,Property,15
+2025-08-01,Sample City A,Area 05,Traffic,11
+2025-08-01,Sample City A,Area 05,Public Order,9
+2025-08-01,Sample City A,Area 05,Cyber,2
+2025-08-01,Sample City A,Area 05,Violence (aggregate),4
+2025-08-01,Sample City A,Area 06,Property,14
+2025-08-01,Sample City A,Area 06,Traffic,6
+2025-08-01,Sample City A,Area 06,Public Order,10
+2025-08-01,Sample City A,Area 06,Cyber,9
+2025-08-01,Sample City A,Area 06,Violence (aggregate),4
+2025-08-01,Sample City A,Area 07,Property,14
+2025-08-01,Sample City A,Area 07,Traffic,9
+2025-08-01,Sample City A,Area 07,Public Order,8
+2025-08-01,Sample City A,Area 07,Cyber,3
+2025-08-01,Sample City A,Area 07,Violence (aggregate),2
+2025-08-01,Sample City A,Area 08,Property,12
+2025-08-01,Sample City A,Area 08,Traffic,13
+2025-08-01,Sample City A,Area 08,Public Order,11
+2025-08-01,Sample City A,Area 08,Cyber,3
+2025-08-01,Sample City A,Area 08,Violence (aggregate),2
+2025-08-01,Sample City B,Area 01,Property,8
+2025-08-01,Sample City B,Area 01,Traffic,9
+2025-08-01,Sample City B,Area 01,Public Order,4
+2025-08-01,Sample City B,Area 01,Cyber,8
+2025-08-01,Sample City B,Area 01,Violence (aggregate),2
+2025-08-01,Sample City B,Area 02,Property,12
+2025-08-01,Sample City B,Area 02,Traffic,9
+2025-08-01,Sample City B,Area 02,Public Order,7
+2025-08-01,Sample City B,Area 02,Cyber,1
+2025-08-01,Sample City B,Area 02,Violence (aggregate),5
+2025-08-01,Sample City B,Area 03,Property,14
+2025-08-01,Sample City B,Area 03,Traffic,12
+2025-08-01,Sample City B,Area 03,Public Order,8
+2025-08-01,Sample City B,Area 03,Cyber,2
+2025-08-01,Sample City B,Area 03,Violence (aggregate),2
+2025-08-01,Sample City B,Area 04,Property,15
+2025-08-01,Sample City B,Area 04,Traffic,10
+2025-08-01,Sample City B,Area 04,Public Order,4
+2025-08-01,Sample City B,Area 04,Cyber,1
+2025-08-01,Sample City B,Area 04,Violence (aggregate),3
+2025-08-01,Sample City B,Area 05,Property,15
+2025-08-01,Sample City B,Area 05,Traffic,10
+2025-08-01,Sample City B,Area 05,Public Order,5
+2025-08-01,Sample City B,Area 05,Cyber,8
+2025-08-01,Sample City B,Area 05,Violence (aggregate),2
+2025-08-01,Sample City B,Area 06,Property,9
+2025-08-01,Sample City B,Area 06,Traffic,6
+2025-08-01,Sample City B,Area 06,Public Order,10
+2025-08-01,Sample City B,Area 06,Cyber,8
+2025-08-01,Sample City B,Area 06,Violence (aggregate),2
+2025-08-01,Sample City B,Area 07,Property,8
+2025-08-01,Sample City B,Area 07,Traffic,6
+2025-08-01,Sample City B,Area 07,Public Order,5
+2025-08-01,Sample City B,Area 07,Cyber,5
+2025-08-01,Sample City B,Area 07,Violence (aggregate),4
+2025-08-01,Sample City B,Area 08,Property,8
+2025-08-01,Sample City B,Area 08,Traffic,16
+2025-08-01,Sample City B,Area 08,Public Order,10
+2025-08-01,Sample City B,Area 08,Cyber,7
+2025-08-01,Sample City B,Area 08,Violence (aggregate),3
+2025-08-01,Sample City C,Area 01,Property,13
+2025-08-01,Sample City C,Area 01,Traffic,11
+2025-08-01,Sample City C,Area 01,Public Order,12
+2025-08-01,Sample City C,Area 01,Cyber,4
+2025-08-01,Sample City C,Area 01,Violence (aggregate),8
+2025-08-01,Sample City C,Area 02,Property,19
+2025-08-01,Sample City C,Area 02,Traffic,21
+2025-08-01,Sample City C,Area 02,Public Order,5
+2025-08-01,Sample City C,Area 02,Cyber,6
+2025-08-01,Sample City C,Area 02,Violence (aggregate),5
+2025-08-01,Sample City C,Area 03,Property,16
+2025-08-01,Sample City C,Area 03,Traffic,16
+2025-08-01,Sample City C,Area 03,Public Order,11
+2025-08-01,Sample City C,Area 03,Cyber,7
+2025-08-01,Sample City C,Area 03,Violence (aggregate),4
+2025-08-01,Sample City C,Area 04,Property,14
+2025-08-01,Sample City C,Area 04,Traffic,17
+2025-08-01,Sample City C,Area 04,Public Order,10
+2025-08-01,Sample City C,Area 04,Cyber,7
+2025-08-01,Sample City C,Area 04,Violence (aggregate),7
+2025-08-01,Sample City C,Area 05,Property,14
+2025-08-01,Sample City C,Area 05,Traffic,8
+2025-08-01,Sample City C,Area 05,Public Order,7
+2025-08-01,Sample City C,Area 05,Cyber,7
+2025-08-01,Sample City C,Area 05,Violence (aggregate),5
+2025-08-01,Sample City C,Area 06,Property,12
+2025-08-01,Sample City C,Area 06,Traffic,10
+2025-08-01,Sample City C,Area 06,Public Order,11
+2025-08-01,Sample City C,Area 06,Cyber,6
+2025-08-01,Sample City C,Area 06,Violence (aggregate),6
+2025-08-01,Sample City C,Area 07,Property,15
+2025-08-01,Sample City C,Area 07,Traffic,12
+2025-08-01,Sample City C,Area 07,Public Order,12
+2025-08-01,Sample City C,Area 07,Cyber,7
+2025-08-01,Sample City C,Area 07,Violence (aggregate),4
+2025-08-01,Sample City C,Area 08,Property,17
+2025-08-01,Sample City C,Area 08,Traffic,18
+2025-08-01,Sample City C,Area 08,Public Order,15
+2025-08-01,Sample City C,Area 08,Cyber,7
+2025-08-01,Sample City C,Area 08,Violence (aggregate),11
+2025-09-01,Sample City A,Area 01,Property,12
+2025-09-01,Sample City A,Area 01,Traffic,15
+2025-09-01,Sample City A,Area 01,Public Order,5
+2025-09-01,Sample City A,Area 01,Cyber,7
+2025-09-01,Sample City A,Area 01,Violence (aggregate),3
+2025-09-01,Sample City A,Area 02,Property,14
+2025-09-01,Sample City A,Area 02,Traffic,15
+2025-09-01,Sample City A,Area 02,Public Order,9
+2025-09-01,Sample City A,Area 02,Cyber,4
+2025-09-01,Sample City A,Area 02,Violence (aggregate),4
+2025-09-01,Sample City A,Area 03,Property,16
+2025-09-01,Sample City A,Area 03,Traffic,8
+2025-09-01,Sample City A,Area 03,Public Order,6
+2025-09-01,Sample City A,Area 03,Cyber,4
+2025-09-01,Sample City A,Area 03,Violence (aggregate),5
+2025-09-01,Sample City A,Area 04,Property,15
+2025-09-01,Sample City A,Area 04,Traffic,15
+2025-09-01,Sample City A,Area 04,Public Order,7
+2025-09-01,Sample City A,Area 04,Cyber,4
+2025-09-01,Sample City A,Area 04,Violence (aggregate),4
+2025-09-01,Sample City A,Area 05,Property,9
+2025-09-01,Sample City A,Area 05,Traffic,23
+2025-09-01,Sample City A,Area 05,Public Order,7
+2025-09-01,Sample City A,Area 05,Cyber,9
+2025-09-01,Sample City A,Area 05,Violence (aggregate),4
+2025-09-01,Sample City A,Area 06,Property,14
+2025-09-01,Sample City A,Area 06,Traffic,18
+2025-09-01,Sample City A,Area 06,Public Order,8
+2025-09-01,Sample City A,Area 06,Cyber,5
+2025-09-01,Sample City A,Area 06,Violence (aggregate),3
+2025-09-01,Sample City A,Area 07,Property,12
+2025-09-01,Sample City A,Area 07,Traffic,5
+2025-09-01,Sample City A,Area 07,Public Order,3
+2025-09-01,Sample City A,Area 07,Cyber,10
+2025-09-01,Sample City A,Area 07,Violence (aggregate),1
+2025-09-01,Sample City A,Area 08,Property,11
+2025-09-01,Sample City A,Area 08,Traffic,17
+2025-09-01,Sample City A,Area 08,Public Order,7
+2025-09-01,Sample City A,Area 08,Cyber,7
+2025-09-01,Sample City A,Area 08,Violence (aggregate),5
+2025-09-01,Sample City B,Area 01,Property,8
+2025-09-01,Sample City B,Area 01,Traffic,10
+2025-09-01,Sample City B,Area 01,Public Order,4
+2025-09-01,Sample City B,Area 01,Cyber,6
+2025-09-01,Sample City B,Area 01,Violence (aggregate),3
+2025-09-01,Sample City B,Area 02,Property,13
+2025-09-01,Sample City B,Area 02,Traffic,7
+2025-09-01,Sample City B,Area 02,Public Order,7
+2025-09-01,Sample City B,Area 02,Cyber,4
+2025-09-01,Sample City B,Area 02,Violence (aggregate),0
+2025-09-01,Sample City B,Area 03,Property,15
+2025-09-01,Sample City B,Area 03,Traffic,12
+2025-09-01,Sample City B,Area 03,Public Order,8
+2025-09-01,Sample City B,Area 03,Cyber,7
+2025-09-01,Sample City B,Area 03,Violence (aggregate),4
+2025-09-01,Sample City B,Area 04,Property,12
+2025-09-01,Sample City B,Area 04,Traffic,12
+2025-09-01,Sample City B,Area 04,Public Order,3
+2025-09-01,Sample City B,Area 04,Cyber,7
+2025-09-01,Sample City B,Area 04,Violence (aggregate),4
+2025-09-01,Sample City B,Area 05,Property,13
+2025-09-01,Sample City B,Area 05,Traffic,9
+2025-09-01,Sample City B,Area 05,Public Order,7
+2025-09-01,Sample City B,Area 05,Cyber,6
+2025-09-01,Sample City B,Area 05,Violence (aggregate),1
+2025-09-01,Sample City B,Area 06,Property,11
+2025-09-01,Sample City B,Area 06,Traffic,7
+2025-09-01,Sample City B,Area 06,Public Order,6
+2025-09-01,Sample City B,Area 06,Cyber,5
+2025-09-01,Sample City B,Area 06,Violence (aggregate),6
+2025-09-01,Sample City B,Area 07,Property,12
+2025-09-01,Sample City B,Area 07,Traffic,12
+2025-09-01,Sample City B,Area 07,Public Order,5
+2025-09-01,Sample City B,Area 07,Cyber,1
+2025-09-01,Sample City B,Area 07,Violence (aggregate),3
+2025-09-01,Sample City B,Area 08,Property,7
+2025-09-01,Sample City B,Area 08,Traffic,8
+2025-09-01,Sample City B,Area 08,Public Order,7
+2025-09-01,Sample City B,Area 08,Cyber,4
+2025-09-01,Sample City B,Area 08,Violence (aggregate),0
+2025-09-01,Sample City C,Area 01,Property,18
+2025-09-01,Sample City C,Area 01,Traffic,15
+2025-09-01,Sample City C,Area 01,Public Order,7
+2025-09-01,Sample City C,Area 01,Cyber,5
+2025-09-01,Sample City C,Area 01,Violence (aggregate),8
+2025-09-01,Sample City C,Area 02,Property,17
+2025-09-01,Sample City C,Area 02,Traffic,12
+2025-09-01,Sample City C,Area 02,Public Order,9
+2025-09-01,Sample City C,Area 02,Cyber,4
+2025-09-01,Sample City C,Area 02,Violence (aggregate),6
+2025-09-01,Sample City C,Area 03,Property,16
+2025-09-01,Sample City C,Area 03,Traffic,6
+2025-09-01,Sample City C,Area 03,Public Order,11
+2025-09-01,Sample City C,Area 03,Cyber,8
+2025-09-01,Sample City C,Area 03,Violence (aggregate),3
+2025-09-01,Sample City C,Area 04,Property,21
+2025-09-01,Sample City C,Area 04,Traffic,17
+2025-09-01,Sample City C,Area 04,Public Order,7
+2025-09-01,Sample City C,Area 04,Cyber,7
+2025-09-01,Sample City C,Area 04,Violence (aggregate),3
+2025-09-01,Sample City C,Area 05,Property,19
+2025-09-01,Sample City C,Area 05,Traffic,12
+2025-09-01,Sample City C,Area 05,Public Order,7
+2025-09-01,Sample City C,Area 05,Cyber,6
+2025-09-01,Sample City C,Area 05,Violence (aggregate),3
+2025-09-01,Sample City C,Area 06,Property,10
+2025-09-01,Sample City C,Area 06,Traffic,10
+2025-09-01,Sample City C,Area 06,Public Order,7
+2025-09-01,Sample City C,Area 06,Cyber,9
+2025-09-01,Sample City C,Area 06,Violence (aggregate),7
+2025-09-01,Sample City C,Area 07,Property,18
+2025-09-01,Sample City C,Area 07,Traffic,16
+2025-09-01,Sample City C,Area 07,Public Order,11
+2025-09-01,Sample City C,Area 07,Cyber,4
+2025-09-01,Sample City C,Area 07,Violence (aggregate),6
+2025-09-01,Sample City C,Area 08,Property,23
+2025-09-01,Sample City C,Area 08,Traffic,17
+2025-09-01,Sample City C,Area 08,Public Order,6
+2025-09-01,Sample City C,Area 08,Cyber,5
+2025-09-01,Sample City C,Area 08,Violence (aggregate),6
+2025-10-01,Sample City A,Area 01,Property,21
+2025-10-01,Sample City A,Area 01,Traffic,10
+2025-10-01,Sample City A,Area 01,Public Order,3
+2025-10-01,Sample City A,Area 01,Cyber,10
+2025-10-01,Sample City A,Area 01,Violence (aggregate),3
+2025-10-01,Sample City A,Area 02,Property,17
+2025-10-01,Sample City A,Area 02,Traffic,18
+2025-10-01,Sample City A,Area 02,Public Order,7
+2025-10-01,Sample City A,Area 02,Cyber,6
+2025-10-01,Sample City A,Area 02,Violence (aggregate),1
+2025-10-01,Sample City A,Area 03,Property,17
+2025-10-01,Sample City A,Area 03,Traffic,18
+2025-10-01,Sample City A,Area 03,Public Order,6
+2025-10-01,Sample City A,Area 03,Cyber,4
+2025-10-01,Sample City A,Area 03,Violence (aggregate),1
+2025-10-01,Sample City A,Area 04,Property,7
+2025-10-01,Sample City A,Area 04,Traffic,14
+2025-10-01,Sample City A,Area 04,Public Order,9
+2025-10-01,Sample City A,Area 04,Cyber,2
+2025-10-01,Sample City A,Area 04,Violence (aggregate),4
+2025-10-01,Sample City A,Area 05,Property,17
+2025-10-01,Sample City A,Area 05,Traffic,19
+2025-10-01,Sample City A,Area 05,Public Order,7
+2025-10-01,Sample City A,Area 05,Cyber,9
+2025-10-01,Sample City A,Area 05,Violence (aggregate),2
+2025-10-01,Sample City A,Area 06,Property,14
+2025-10-01,Sample City A,Area 06,Traffic,9
+2025-10-01,Sample City A,Area 06,Public Order,6
+2025-10-01,Sample City A,Area 06,Cyber,5
+2025-10-01,Sample City A,Area 06,Violence (aggregate),4
+2025-10-01,Sample City A,Area 07,Property,16
+2025-10-01,Sample City A,Area 07,Traffic,13
+2025-10-01,Sample City A,Area 07,Public Order,11
+2025-10-01,Sample City A,Area 07,Cyber,4
+2025-10-01,Sample City A,Area 07,Violence (aggregate),5
+2025-10-01,Sample City A,Area 08,Property,21
+2025-10-01,Sample City A,Area 08,Traffic,12
+2025-10-01,Sample City A,Area 08,Public Order,8
+2025-10-01,Sample City A,Area 08,Cyber,5
+2025-10-01,Sample City A,Area 08,Violence (aggregate),4
+2025-10-01,Sample City B,Area 01,Property,5
+2025-10-01,Sample City B,Area 01,Traffic,10
+2025-10-01,Sample City B,Area 01,Public Order,7
+2025-10-01,Sample City B,Area 01,Cyber,6
+2025-10-01,Sample City B,Area 01,Violence (aggregate),5
+2025-10-01,Sample City B,Area 02,Property,11
+2025-10-01,Sample City B,Area 02,Traffic,8
+2025-10-01,Sample City B,Area 02,Public Order,4
+2025-10-01,Sample City B,Area 02,Cyber,6
+2025-10-01,Sample City B,Area 02,Violence (aggregate),2
+2025-10-01,Sample City B,Area 03,Property,11
+2025-10-01,Sample City B,Area 03,Traffic,11
+2025-10-01,Sample City B,Area 03,Public Order,5
+2025-10-01,Sample City B,Area 03,Cyber,4
+2025-10-01,Sample City B,Area 03,Violence (aggregate),7
+2025-10-01,Sample City B,Area 04,Property,9
+2025-10-01,Sample City B,Area 04,Traffic,8
+2025-10-01,Sample City B,Area 04,Public Order,3
+2025-10-01,Sample City B,Area 04,Cyber,7
+2025-10-01,Sample City B,Area 04,Violence (aggregate),2
+2025-10-01,Sample City B,Area 05,Property,14
+2025-10-01,Sample City B,Area 05,Traffic,9
+2025-10-01,Sample City B,Area 05,Public Order,7
+2025-10-01,Sample City B,Area 05,Cyber,6
+2025-10-01,Sample City B,Area 05,Violence (aggregate),7
+2025-10-01,Sample City B,Area 06,Property,14
+2025-10-01,Sample City B,Area 06,Traffic,6
+2025-10-01,Sample City B,Area 06,Public Order,6
+2025-10-01,Sample City B,Area 06,Cyber,4
+2025-10-01,Sample City B,Area 06,Violence (aggregate),5
+2025-10-01,Sample City B,Area 07,Property,7
+2025-10-01,Sample City B,Area 07,Traffic,12
+2025-10-01,Sample City B,Area 07,Public Order,8
+2025-10-01,Sample City B,Area 07,Cyber,5
+2025-10-01,Sample City B,Area 07,Violence (aggregate),0
+2025-10-01,Sample City B,Area 08,Property,8
+2025-10-01,Sample City B,Area 08,Traffic,13
+2025-10-01,Sample City B,Area 08,Public Order,5
+2025-10-01,Sample City B,Area 08,Cyber,4
+2025-10-01,Sample City B,Area 08,Violence (aggregate),3
+2025-10-01,Sample City C,Area 01,Property,19
+2025-10-01,Sample City C,Area 01,Traffic,16
+2025-10-01,Sample City C,Area 01,Public Order,15
+2025-10-01,Sample City C,Area 01,Cyber,3
+2025-10-01,Sample City C,Area 01,Violence (aggregate),2
+2025-10-01,Sample City C,Area 02,Property,13
+2025-10-01,Sample City C,Area 02,Traffic,12
+2025-10-01,Sample City C,Area 02,Public Order,3
+2025-10-01,Sample City C,Area 02,Cyber,4
+2025-10-01,Sample City C,Area 02,Violence (aggregate),3
+2025-10-01,Sample City C,Area 03,Property,11
+2025-10-01,Sample City C,Area 03,Traffic,7
+2025-10-01,Sample City C,Area 03,Public Order,9
+2025-10-01,Sample City C,Area 03,Cyber,9
+2025-10-01,Sample City C,Area 03,Violence (aggregate),3
+2025-10-01,Sample City C,Area 04,Property,17
+2025-10-01,Sample City C,Area 04,Traffic,15
+2025-10-01,Sample City C,Area 04,Public Order,15
+2025-10-01,Sample City C,Area 04,Cyber,8
+2025-10-01,Sample City C,Area 04,Violence (aggregate),6
+2025-10-01,Sample City C,Area 05,Property,27
+2025-10-01,Sample City C,Area 05,Traffic,16
+2025-10-01,Sample City C,Area 05,Public Order,9
+2025-10-01,Sample City C,Area 05,Cyber,8
+2025-10-01,Sample City C,Area 05,Violence (aggregate),3
+2025-10-01,Sample City C,Area 06,Property,16
+2025-10-01,Sample City C,Area 06,Traffic,16
+2025-10-01,Sample City C,Area 06,Public Order,5
+2025-10-01,Sample City C,Area 06,Cyber,11
+2025-10-01,Sample City C,Area 06,Violence (aggregate),7
+2025-10-01,Sample City C,Area 07,Property,19
+2025-10-01,Sample City C,Area 07,Traffic,13
+2025-10-01,Sample City C,Area 07,Public Order,10
+2025-10-01,Sample City C,Area 07,Cyber,7
+2025-10-01,Sample City C,Area 07,Violence (aggregate),6
+2025-10-01,Sample City C,Area 08,Property,12
+2025-10-01,Sample City C,Area 08,Traffic,19
+2025-10-01,Sample City C,Area 08,Public Order,11
+2025-10-01,Sample City C,Area 08,Cyber,8
+2025-10-01,Sample City C,Area 08,Violence (aggregate),7
+2025-11-01,Sample City A,Area 01,Property,15
+2025-11-01,Sample City A,Area 01,Traffic,12
+2025-11-01,Sample City A,Area 01,Public Order,9
+2025-11-01,Sample City A,Area 01,Cyber,6
+2025-11-01,Sample City A,Area 01,Violence (aggregate),8
+2025-11-01,Sample City A,Area 02,Property,19
+2025-11-01,Sample City A,Area 02,Traffic,18
+2025-11-01,Sample City A,Area 02,Public Order,12
+2025-11-01,Sample City A,Area 02,Cyber,11
+2025-11-01,Sample City A,Area 02,Violence (aggregate),4
+2025-11-01,Sample City A,Area 03,Property,22
+2025-11-01,Sample City A,Area 03,Traffic,13
+2025-11-01,Sample City A,Area 03,Public Order,6
+2025-11-01,Sample City A,Area 03,Cyber,11
+2025-11-01,Sample City A,Area 03,Violence (aggregate),4
+2025-11-01,Sample City A,Area 04,Property,17
+2025-11-01,Sample City A,Area 04,Traffic,12
+2025-11-01,Sample City A,Area 04,Public Order,8
+2025-11-01,Sample City A,Area 04,Cyber,14
+2025-11-01,Sample City A,Area 04,Violence (aggregate),5
+2025-11-01,Sample City A,Area 05,Property,17
+2025-11-01,Sample City A,Area 05,Traffic,16
+2025-11-01,Sample City A,Area 05,Public Order,13
+2025-11-01,Sample City A,Area 05,Cyber,6
+2025-11-01,Sample City A,Area 05,Violence (aggregate),5
+2025-11-01,Sample City A,Area 06,Property,15
+2025-11-01,Sample City A,Area 06,Traffic,8
+2025-11-01,Sample City A,Area 06,Public Order,14
+2025-11-01,Sample City A,Area 06,Cyber,5
+2025-11-01,Sample City A,Area 06,Violence (aggregate),4
+2025-11-01,Sample City A,Area 07,Property,10
+2025-11-01,Sample City A,Area 07,Traffic,10
+2025-11-01,Sample City A,Area 07,Public Order,9
+2025-11-01,Sample City A,Area 07,Cyber,10
+2025-11-01,Sample City A,Area 07,Violence (aggregate),3
+2025-11-01,Sample City A,Area 08,Property,21
+2025-11-01,Sample City A,Area 08,Traffic,16
+2025-11-01,Sample City A,Area 08,Public Order,14
+2025-11-01,Sample City A,Area 08,Cyber,9
+2025-11-01,Sample City A,Area 08,Violence (aggregate),8
+2025-11-01,Sample City B,Area 01,Property,12
+2025-11-01,Sample City B,Area 01,Traffic,11
+2025-11-01,Sample City B,Area 01,Public Order,9
+2025-11-01,Sample City B,Area 01,Cyber,7
+2025-11-01,Sample City B,Area 01,Violence (aggregate),5
+2025-11-01,Sample City B,Area 02,Property,11
+2025-11-01,Sample City B,Area 02,Traffic,7
+2025-11-01,Sample City B,Area 02,Public Order,10
+2025-11-01,Sample City B,Area 02,Cyber,4
+2025-11-01,Sample City B,Area 02,Violence (aggregate),5
+2025-11-01,Sample City B,Area 03,Property,12
+2025-11-01,Sample City B,Area 03,Traffic,14
+2025-11-01,Sample City B,Area 03,Public Order,8
+2025-11-01,Sample City B,Area 03,Cyber,1
+2025-11-01,Sample City B,Area 03,Violence (aggregate),2
+2025-11-01,Sample City B,Area 04,Property,11
+2025-11-01,Sample City B,Area 04,Traffic,12
+2025-11-01,Sample City B,Area 04,Public Order,3
+2025-11-01,Sample City B,Area 04,Cyber,4
+2025-11-01,Sample City B,Area 04,Violence (aggregate),5
+2025-11-01,Sample City B,Area 05,Property,7
+2025-11-01,Sample City B,Area 05,Traffic,12
+2025-11-01,Sample City B,Area 05,Public Order,13
+2025-11-01,Sample City B,Area 05,Cyber,5
+2025-11-01,Sample City B,Area 05,Violence (aggregate),2
+2025-11-01,Sample City B,Area 06,Property,18
+2025-11-01,Sample City B,Area 06,Traffic,10
+2025-11-01,Sample City B,Area 06,Public Order,6
+2025-11-01,Sample City B,Area 06,Cyber,6
+2025-11-01,Sample City B,Area 06,Violence (aggregate),1
+2025-11-01,Sample City B,Area 07,Property,17
+2025-11-01,Sample City B,Area 07,Traffic,19
+2025-11-01,Sample City B,Area 07,Public Order,11
+2025-11-01,Sample City B,Area 07,Cyber,4
+2025-11-01,Sample City B,Area 07,Violence (aggregate),1
+2025-11-01,Sample City B,Area 08,Property,8
+2025-11-01,Sample City B,Area 08,Traffic,15
+2025-11-01,Sample City B,Area 08,Public Order,7
+2025-11-01,Sample City B,Area 08,Cyber,3
+2025-11-01,Sample City B,Area 08,Violence (aggregate),5
+2025-11-01,Sample City C,Area 01,Property,30
+2025-11-01,Sample City C,Area 01,Traffic,15
+2025-11-01,Sample City C,Area 01,Public Order,13
+2025-11-01,Sample City C,Area 01,Cyber,8
+2025-11-01,Sample City C,Area 01,Violence (aggregate),4
+2025-11-01,Sample City C,Area 02,Property,18
+2025-11-01,Sample City C,Area 02,Traffic,12
+2025-11-01,Sample City C,Area 02,Public Order,10
+2025-11-01,Sample City C,Area 02,Cyber,3
+2025-11-01,Sample City C,Area 02,Violence (aggregate),3
+2025-11-01,Sample City C,Area 03,Property,24
+2025-11-01,Sample City C,Area 03,Traffic,15
+2025-11-01,Sample City C,Area 03,Public Order,9
+2025-11-01,Sample City C,Area 03,Cyber,7
+2025-11-01,Sample City C,Area 03,Violence (aggregate),4
+2025-11-01,Sample City C,Area 04,Property,14
+2025-11-01,Sample City C,Area 04,Traffic,14
+2025-11-01,Sample City C,Area 04,Public Order,11
+2025-11-01,Sample City C,Area 04,Cyber,8
+2025-11-01,Sample City C,Area 04,Violence (aggregate),3
+2025-11-01,Sample City C,Area 05,Property,13
+2025-11-01,Sample City C,Area 05,Traffic,14
+2025-11-01,Sample City C,Area 05,Public Order,10
+2025-11-01,Sample City C,Area 05,Cyber,10
+2025-11-01,Sample City C,Area 05,Violence (aggregate),9
+2025-11-01,Sample City C,Area 06,Property,20
+2025-11-01,Sample City C,Area 06,Traffic,17
+2025-11-01,Sample City C,Area 06,Public Order,7
+2025-11-01,Sample City C,Area 06,Cyber,8
+2025-11-01,Sample City C,Area 06,Violence (aggregate),5
+2025-11-01,Sample City C,Area 07,Property,25
+2025-11-01,Sample City C,Area 07,Traffic,16
+2025-11-01,Sample City C,Area 07,Public Order,2
+2025-11-01,Sample City C,Area 07,Cyber,6
+2025-11-01,Sample City C,Area 07,Violence (aggregate),9
+2025-11-01,Sample City C,Area 08,Property,13
+2025-11-01,Sample City C,Area 08,Traffic,13
+2025-11-01,Sample City C,Area 08,Public Order,6
+2025-11-01,Sample City C,Area 08,Cyber,14
+2025-11-01,Sample City C,Area 08,Violence (aggregate),7
+2025-12-01,Sample City A,Area 01,Property,23
+2025-12-01,Sample City A,Area 01,Traffic,15
+2025-12-01,Sample City A,Area 01,Public Order,6
+2025-12-01,Sample City A,Area 01,Cyber,9
+2025-12-01,Sample City A,Area 01,Violence (aggregate),5
+2025-12-01,Sample City A,Area 02,Property,13
+2025-12-01,Sample City A,Area 02,Traffic,18
+2025-12-01,Sample City A,Area 02,Public Order,13
+2025-12-01,Sample City A,Area 02,Cyber,5
+2025-12-01,Sample City A,Area 02,Violence (aggregate),6
+2025-12-01,Sample City A,Area 03,Property,18
+2025-12-01,Sample City A,Area 03,Traffic,19
+2025-12-01,Sample City A,Area 03,Public Order,9
+2025-12-01,Sample City A,Area 03,Cyber,12
+2025-12-01,Sample City A,Area 03,Violence (aggregate),6
+2025-12-01,Sample City A,Area 04,Property,20
+2025-12-01,Sample City A,Area 04,Traffic,13
+2025-12-01,Sample City A,Area 04,Public Order,9
+2025-12-01,Sample City A,Area 04,Cyber,8
+2025-12-01,Sample City A,Area 04,Violence (aggregate),6
+2025-12-01,Sample City A,Area 05,Property,15
+2025-12-01,Sample City A,Area 05,Traffic,15
+2025-12-01,Sample City A,Area 05,Public Order,17
+2025-12-01,Sample City A,Area 05,Cyber,6
+2025-12-01,Sample City A,Area 05,Violence (aggregate),3
+2025-12-01,Sample City A,Area 06,Property,14
+2025-12-01,Sample City A,Area 06,Traffic,12
+2025-12-01,Sample City A,Area 06,Public Order,7
+2025-12-01,Sample City A,Area 06,Cyber,12
+2025-12-01,Sample City A,Area 06,Violence (aggregate),6
+2025-12-01,Sample City A,Area 07,Property,15
+2025-12-01,Sample City A,Area 07,Traffic,16
+2025-12-01,Sample City A,Area 07,Public Order,3
+2025-12-01,Sample City A,Area 07,Cyber,4
+2025-12-01,Sample City A,Area 07,Violence (aggregate),5
+2025-12-01,Sample City A,Area 08,Property,19
+2025-12-01,Sample City A,Area 08,Traffic,21
+2025-12-01,Sample City A,Area 08,Public Order,12
+2025-12-01,Sample City A,Area 08,Cyber,3
+2025-12-01,Sample City A,Area 08,Violence (aggregate),3
+2025-12-01,Sample City B,Area 01,Property,11
+2025-12-01,Sample City B,Area 01,Traffic,9
+2025-12-01,Sample City B,Area 01,Public Order,9
+2025-12-01,Sample City B,Area 01,Cyber,4
+2025-12-01,Sample City B,Area 01,Violence (aggregate),2
+2025-12-01,Sample City B,Area 02,Property,15
+2025-12-01,Sample City B,Area 02,Traffic,17
+2025-12-01,Sample City B,Area 02,Public Order,6
+2025-12-01,Sample City B,Area 02,Cyber,5
+2025-12-01,Sample City B,Area 02,Violence (aggregate),6
+2025-12-01,Sample City B,Area 03,Property,13
+2025-12-01,Sample City B,Area 03,Traffic,5
+2025-12-01,Sample City B,Area 03,Public Order,4
+2025-12-01,Sample City B,Area 03,Cyber,5
+2025-12-01,Sample City B,Area 03,Violence (aggregate),4
+2025-12-01,Sample City B,Area 04,Property,18
+2025-12-01,Sample City B,Area 04,Traffic,16
+2025-12-01,Sample City B,Area 04,Public Order,8
+2025-12-01,Sample City B,Area 04,Cyber,4
+2025-12-01,Sample City B,Area 04,Violence (aggregate),2
+2025-12-01,Sample City B,Area 05,Property,11
+2025-12-01,Sample City B,Area 05,Traffic,18
+2025-12-01,Sample City B,Area 05,Public Order,4
+2025-12-01,Sample City B,Area 05,Cyber,8
+2025-12-01,Sample City B,Area 05,Violence (aggregate),4
+2025-12-01,Sample City B,Area 06,Property,15
+2025-12-01,Sample City B,Area 06,Traffic,15
+2025-12-01,Sample City B,Area 06,Public Order,12
+2025-12-01,Sample City B,Area 06,Cyber,11
+2025-12-01,Sample City B,Area 06,Violence (aggregate),4
+2025-12-01,Sample City B,Area 07,Property,12
+2025-12-01,Sample City B,Area 07,Traffic,10
+2025-12-01,Sample City B,Area 07,Public Order,8
+2025-12-01,Sample City B,Area 07,Cyber,7
+2025-12-01,Sample City B,Area 07,Violence (aggregate),8
+2025-12-01,Sample City B,Area 08,Property,16
+2025-12-01,Sample City B,Area 08,Traffic,17
+2025-12-01,Sample City B,Area 08,Public Order,3
+2025-12-01,Sample City B,Area 08,Cyber,6
+2025-12-01,Sample City B,Area 08,Violence (aggregate),4
+2025-12-01,Sample City C,Area 01,Property,21
+2025-12-01,Sample City C,Area 01,Traffic,23
+2025-12-01,Sample City C,Area 01,Public Order,11
+2025-12-01,Sample City C,Area 01,Cyber,6
+2025-12-01,Sample City C,Area 01,Violence (aggregate),8
+2025-12-01,Sample City C,Area 02,Property,19
+2025-12-01,Sample City C,Area 02,Traffic,15
+2025-12-01,Sample City C,Area 02,Public Order,8
+2025-12-01,Sample City C,Area 02,Cyber,8
+2025-12-01,Sample City C,Area 02,Violence (aggregate),8
+2025-12-01,Sample City C,Area 03,Property,20
+2025-12-01,Sample City C,Area 03,Traffic,17
+2025-12-01,Sample City C,Area 03,Public Order,10
+2025-12-01,Sample City C,Area 03,Cyber,6
+2025-12-01,Sample City C,Area 03,Violence (aggregate),6
+2025-12-01,Sample City C,Area 04,Property,21
+2025-12-01,Sample City C,Area 04,Traffic,22
+2025-12-01,Sample City C,Area 04,Public Order,7
+2025-12-01,Sample City C,Area 04,Cyber,7
+2025-12-01,Sample City C,Area 04,Violence (aggregate),6
+2025-12-01,Sample City C,Area 05,Property,32
+2025-12-01,Sample City C,Area 05,Traffic,26
+2025-12-01,Sample City C,Area 05,Public Order,7
+2025-12-01,Sample City C,Area 05,Cyber,6
+2025-12-01,Sample City C,Area 05,Violence (aggregate),6
+2025-12-01,Sample City C,Area 06,Property,23
+2025-12-01,Sample City C,Area 06,Traffic,19
+2025-12-01,Sample City C,Area 06,Public Order,14
+2025-12-01,Sample City C,Area 06,Cyber,8
+2025-12-01,Sample City C,Area 06,Violence (aggregate),5
+2025-12-01,Sample City C,Area 07,Property,12
+2025-12-01,Sample City C,Area 07,Traffic,15
+2025-12-01,Sample City C,Area 07,Public Order,11
+2025-12-01,Sample City C,Area 07,Cyber,5
+2025-12-01,Sample City C,Area 07,Violence (aggregate),9
+2025-12-01,Sample City C,Area 08,Property,22
+2025-12-01,Sample City C,Area 08,Traffic,14
+2025-12-01,Sample City C,Area 08,Public Order,10
+2025-12-01,Sample City C,Area 08,Cyber,2
+2025-12-01,Sample City C,Area 08,Violence (aggregate),7
